@@ -47,8 +47,19 @@ website:
         href: people.qmd
 
     right: 
-      - text: CV
-        href: files/nsf-biosketch.pdf
+      #- text: CV
+      #  href: files/nsf-biosketch.pdf
+      - text: Home
+      - text: Team
+      - text: Research
+      - text: About
+        menu:
+          - text: News
+            href: posts.qmd#category=news
+          - text: Events
+            href: posts.qmd#category=event      
+          - text: Contact
+            href: contact.qmd     
       - icon: github
         href: https://github.com/drganghe/quarto-academic-website-template
         target: _blank
