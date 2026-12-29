@@ -1,0 +1,5 @@
+---
+title: "Labs"
+#subtitle: "I teach."
+title-block-banner: false
+---

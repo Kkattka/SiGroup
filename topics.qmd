@@ -1,0 +1,22 @@
+---
+title: "Topics"
+#subtitle: "I teach."
+title-block-banner: false
+format: dashboard
+---
+
+## Row
+
+::: {.card title="Topic A"}
+![](files/images/placeholder4.JPG)
+fig-alt = text
+Short summary of topic A. Add a #[link](files/topics/synthesis.qmd) if you like.
+:::
+
+::: {.card title="Topic B"}
+Short summary of topic B.
+:::
+
+::: {.card title="Topic C"}
+Short summary of topic C.
+:::

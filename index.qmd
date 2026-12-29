@@ -1,5 +1,5 @@
 ---
-title: "Quarto Academic, PhD"
+title: "Welcome to the .... group"
 description-meta: "Quarto Academic Website Template adapted by Dr. Gang He"
 image: "files/images/placeholder4.JPG"
 page-navigation: false
@@ -11,38 +11,38 @@ about:
   id: hero-heading
   template: trestles
   image-width: 70%
-  links:
-    - icon: sun
-      text: Lab
-      href: https://www.github.com
-      target: _blank
-    - icon: globe
-      text: Uprofile
-      href: https://baruch.cuny.edu
-      target: _blank
-    - icon: envelope
-      text: E-mail
-      href: mailto:email@gmail.com    
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
-      target: _blank
-    - icon: youtube
-      text: YouTube
-      href: https://www.youtube.com     
-      target: _blank 
-    - text: "{{< ai orcid >}} ORCID"   # use academic icons, "" are needed, you also need to install the fontawesome extension
-      href: https://orcid.org
-      target: _blank
-    - text: "{{< ai clarivate >}} Web of Science"
-      href: https://www.webofscience.com  
-      target: _blank
-    - text: "{{< ai scopus >}} Scopus"
-      href: https://www.scopus.com
-      target: _blank
-    - text: "{{< ai google-scholar >}} Google Scholar"
-      href: https://scholar.google.com
-      target: _blank
+  #links:
+  #  - icon: sun
+  #    text: Lab
+  #    href: https://www.github.com
+  #    target: _blank
+  #  - icon: globe
+  #    text: Uprofile
+  #    href: https://baruch.cuny.edu
+  #    target: _blank
+  #  - icon: envelope
+  #    text: E-mail
+  #    href: mailto:email@gmail.com    
+  #  - icon: linkedin
+  #    text: LinkedIn
+  #    href: https://linkedin.com
+  #    target: _blank
+  #  - icon: youtube
+  #    text: YouTube
+  #    href: https://www.youtube.com     
+  #    target: _blank 
+  #  - text: "{{< ai orcid >}} ORCID"   # use academic icons, "" are needed, you also need to install the fontawesome extension
+  #    href: https://orcid.org
+  #    target: _blank
+  #  - text: "{{< ai clarivate >}} Web of Science"
+  #    href: https://www.webofscience.com  
+  #    target: _blank
+  #  - text: "{{< ai scopus >}} Scopus"
+  #    href: https://www.scopus.com
+  #    target: _blank
+  #  - text: "{{< ai google-scholar >}} Google Scholar"
+  #    href: https://scholar.google.com
+  #    target: _blank
 #    - text: "{{< ai researchgate >}} Research Gate"
 #      href: https://www.researchgate.net
 #      target: _blank
@@ -66,26 +66,7 @@ listing:   # Comment the listing section and delete corresponding lines in the i
 ---
 
 :::{#hero-heading}
-
-I'm a [Quarto Academeic Website Template](https://github.com/drganghe/quarto-academic-website-template) adapted by [Dr. Gang He](http://drganghe.github.io).
-
-I'm a template that you can fork to build your own website with easy adaptation and deployment.
-
-I can automatically generate a neat publication list from an Excel file and enabling categories and filters.
-
-Check [Quarto Academic Website Examples and Tips](https://drganghe.github.io/quarto-academic-site-examples.html) and [README.md](https://github.com/drganghe/quarto-academic-website-template/blob/main/README.md) for more detailed instructions.
-
-## Experience
-
-- Researcher, Univerisity
-- Consultant, Company
-- Intern, Institute
-
-## Education
-
-- PhD, Univerisity
-- Master, Univerisity
-- Bachelor, Univerisity
+We are a small group focused on silicon quantum dots. Quantum dots were invented in the 1980s and now even serve as light emitters in commercial devices such as quantum-dot LED TVs. But silicon is different: it is much less toxic than traditional cadmium- or indium-based quantum dots. As covalently bonded structures, Si dots require completely different synthetic approaches and are in many other ways different from other dots. In silicon, the drastical decrease in size down to tens of thousands or even thousands of atoms literally lights up the material and, when sufficiently small, Si dots start to emit light even if classical silicon crystals are almost completely dark. We synthesize these tiny dots in our lab and then we try to understand what we see (or do not see). We are working on tailoring their surface reactivity. We like the versatility of this material, and we especially like light :)
 
 :::
 

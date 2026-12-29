@@ -26,5 +26,12 @@
   {
     "listing": "/pub-listing.html",
     "items": []
+  },
+  {
+    "listing": "/topics.html",
+    "items": [
+      "/files/topics/surface.html",
+      "/files/topics/synthesis.html"
+    ]
   }
 ]
