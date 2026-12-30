@@ -43,6 +43,7 @@ website:
             href: projects.qmd  
       - text: News
         href: posts.qmd#category=news
+      - text: Collaborations
       - text: Join us  
         href: joinus.qmd
         #menu:

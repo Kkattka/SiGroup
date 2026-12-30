@@ -5,18 +5,38 @@ title-block-banner: false
 format: dashboard
 ---
 
+
 ## Row
 
-::: {.card title="Topic A"}
+::: {.card title="Synthesis of silicon quantum dots"}
 ![](files/images/placeholder4.JPG)
-fig-alt = text
-Short summary of topic A. Add a #[link](files/topics/synthesis.qmd) if you like.
+
+We synthesize silicon quantum dots in **non-thermal plasma** (see [more](synthesis.qmd)). 
 :::
 
-::: {.card title="Topic B"}
-Short summary of topic B.
+::: {.card title="Tuning the surface chemistry"}
+![](files/images/placeholder4.JPG)
+
+We tune surface chemistry of silicon quantum dots via **hydrosilylation, in-flight reaction in plasma** or by using **plasma-activated liquids** (see [more](chemistry.qmd)).
+
 :::
 
-::: {.card title="Topic C"}
+::: {.card title="**Optical properties**"}
+![](files/images/placeholder4.JPG)
 Short summary of topic C.
+:::
+
+## Row
+
+::: {.card title="**Structural properties**"}
+![](files/images/placeholder4.JPG)
+Short summary of topic C.
+:::
+
+::: {.card title="**Prospective applications**"}
+![](files/images/placeholder4.JPG)
+Short summary of topic C.
+:::
+
+::: {.card title=""}
 :::

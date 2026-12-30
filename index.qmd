@@ -77,7 +77,7 @@ We synthesize these tiny dots in our lab and then we try to understand what we s
 
 <!-- Delete the following section and delete corresponding lines in the yaml part to remove the recent posts -->
 ## Recent Posts
-Check out the latest &nbsp;[Papers](posts.qmd#category=paper)&nbsp;, &nbsp;[News](posts.qmd#category=news)&nbsp;, &nbsp;[Events](posts.qmd#category=event)&nbsp;, and &nbsp;[More »](/posts.qmd)
+Check out our latest &nbsp;[Papers](pub-listing.qmd)&nbsp; and [News](posts.qmd#category=news)
 
 :::{#recent-posts}
 :::

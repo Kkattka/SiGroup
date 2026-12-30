@@ -12,3 +12,18 @@ a {
   &:hover   { color: $hover-color; }
   &:active  { color: #bf8822; }
 }
+
+/*-- scss:rules --*/
+.quarto-dashboard .bslib-grid,
+.quarto-dashboard .card-body,
+.quarto-dashboard .bslib-gap-spacing {
+  gap: 40px !important;
+.card-header {
+  font-weight: bold;
+}
+}
+
+.card img {
+  max-width: 300px;
+  height: auto;
+}

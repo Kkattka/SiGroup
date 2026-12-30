@@ -1,0 +1,18 @@
+---
+title: "Topics"
+#subtitle: "I teach."
+title-block-banner: false
+format: dashboard
+---
+## Row
+
+::: {.card title="Synthesis of silicon quantum dots"}
+
+In general, silicon needs to be heated to <em>high temperatures</em> to form crystalline structures. Our synthetic approach bypasses this requirement. For this, we apply a synthetic approach originally developed by Prof. Uwe Kortshagen at the University of Minnesota based on <em>non-thermal plasma</em>, which is a highly reactive environment consisting of charged particles (ions and electrons) and radical species. The energetic conditions in non-thermal plasma are governed by the <em>kinetic energy of positively charged </em>ions rather than by temperature and, with proper settings, they allow us to access reactions which would otherwise be difficult to carry out. Our approach also addresses the second issue with the synthesis of crystalline silicon structures. Finding an appropriate precursor, or <em>source of silicon</em>, can be generally problematic due to the strength of the covalent silicon-silicon bond. In non-thermal plasma, nanostructures are synthesized from gas phase, which means that a very simple molecule of a common industrial gas, <em>silane</em> or SiH<sub>4</sub>, can be the source of "pure" silicon, which then crystallizes into the tiny ordered structures directly from the gas phase. 
+
+To synthesize silicon quantum dots, we built and operate <em>a low-pressure glass flow-through reactor</em> with electrodes in its midsection. A mixture of synthesis gases (argon, silane, hydrogen) is fed through the top of the reactor and the silicon nanoparticles and quantum dots form in-flight in the area between the electrodes where the discharge burns. The properties of the produced material can be tuned by changing the synthesis parameters (applied power, flow and composition of the synthesis gases), which influence both the energetics and the chemical reactions occurring in the active area. The produced material can be <em>amorphous or crystalline</em>, we can <em>vary the size</em> of the synthesized particles and we can even influence the structural ordering of the surface by changing <em>dominant faceting</em>. The crystallization process is extremely fast, the corresponding residence time, or the time the forming particle spends in the active plasma, ranges between 10 and 30 ms in our system. Tuning the residence time allows us to change the size of the produced particles in <em>the quantum-dot range (2-6 nm) and up to about 20 nm</em>. Larger structures are more difficult to produce in a flow-through reactor as the active plasma region needs to be sufficiently long, energetic and homogeneous to produce the desired material.
+
+Tabulka s parametery, obrazek, odkaz na laborku, pripadne tabulka s parametry muze byt v laborce ????
+
+[Close](topics.qmd){.btn .btn-primary}
+:::
