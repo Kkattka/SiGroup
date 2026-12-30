@@ -13,14 +13,14 @@ listing:
     template: pub-listing.ejs
     include:
       section: "Publications"
-  - id: peer-reviewed
+  - id: older
     contents: publications.yml
     type: custom
     page-size: 100
     categories: numbered
     template: pub-listing.ejs
     include:
-      section: "Peer-reviewed Journal Paper"
+      section: "Older Publications"
 css: pub-listing.css
 filters: [remove-stray-divfence.lua]  # This filter is used to remove stray ":::" strings that leak into the HTML output when Quarto's listing wrapper fenced divs are interrupted by raw HTML blocks from the EJS template.
 ---
@@ -31,9 +31,9 @@ filters: [remove-stray-divfence.lua]  # This filter is used to remove stray ":::
 ::: {#publications}
 :::
 
-## Peer-reviewed Journal Papers
+## Selected older publications
 
-::: {#peer-reviewed}
+::: {#older}
 :::
 
 

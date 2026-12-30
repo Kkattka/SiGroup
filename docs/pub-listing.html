@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40d72164a36b1f47e9d70c311e0b4789.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2dce5c3dd4719dc280dc9f809a0453e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -104,20 +104,20 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-peer-reviewed .list');
+    const listingTargetEl = window.document.querySelector('#listing-older .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-authors','listing-year','listing-date','listing-title','listing-journal','listing-volume','listing-pages','listing-doi','listing-categories','listing-issue',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-section","listing-authors","listing-year","listing-date","listing-title","listing-journal","listing-volume","listing-pages","listing-doi","listing-categories","listing-issue"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-peer-reviewed'] = new List('listing-peer-reviewed', options);
+    window['quarto-listings']['listing-older'] = new List('listing-older', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -267,10 +267,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#peer-reviewed-journal-papers" id="toc-peer-reviewed-journal-papers" class="nav-link active" data-scroll-target="#peer-reviewed-journal-papers">Peer-reviewed Journal Papers</a></li>
+  <li><a href="#selected-older-publications" id="toc-selected-older-publications" class="nav-link active" data-scroll-target="#selected-older-publications">Selected older publications</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(7)</span></div><div class="category" data-category="MjAyMw==">2023 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="MjAyNA==">2024 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="MjAyNQ==">2025 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="MjAyNg==">2026 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YmF0dGVyaWVz">batteries <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZmFjZXRpbmc=">faceting <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGlmZXRpbWVz">lifetimes <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bWV0aG9kb2xvZ3k=">methodology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGhvdG9sdW1pbmVzY2VuY2U=">photoluminescence <span class="quarto-category-count">(5)</span></div><div class="category" data-category="cGhvdG9sdW1pbmVzY2VuY2UlMjBxdWFudHVtJTIweWllbGQ=">photoluminescence quantum yield <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGxhc21hLWFjdGl2YXRlZCUyMHdhdGVy">plasma-activated water <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cXVhbnR1bSUyMGRvdHM=">quantum dots <span class="quarto-category-count">(7)</span></div><div class="category" data-category="cXVhbnR1bSUyMHlpZWxk">quantum yield <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2lsaWNvbg==">silicon <span class="quarto-category-count">(5)</span></div><div class="category" data-category="c3RydWN0dXJl">structure <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg==">surface modification <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3ludGhlc2lz">synthesis <span class="quarto-category-count">(2)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(22)</span></div><div class="category" data-category="MjAyMg==">2022 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="MjAyMw==">2023 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="MjAyNA==">2024 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="MjAyNQ==">2025 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="MjAyNg==">2026 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YmF0dGVyaWVz">batteries <span class="quarto-category-count">(1)</span></div><div class="category" data-category="REZU">DFT <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ==">electronic structure <span class="quarto-category-count">(6)</span></div><div class="category" data-category="ZmFjZXRpbmc=">faceting <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2VybWFuaXVt">germanium <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGFzZXI=">laser <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGlmZXRpbWVz">lifetimes <span class="quarto-category-count">(5)</span></div><div class="category" data-category="bWV0aG9kb2xvZ3k=">methodology <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bm9uLXRoZXJtYWwlMjBwbGFzbWE=">non-thermal plasma <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGhvdG9sdW1pbmVzY2VuY2U=">photoluminescence <span class="quarto-category-count">(11)</span></div><div class="category" data-category="cGhvdG9sdW1pbmVzY2VuY2UlMjBxdWFudHVtJTIweWllbGQ=">photoluminescence quantum yield <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGxhc21hLWFjdGl2YXRlZCUyMHdhdGVy">plasma-activated water <span class="quarto-category-count">(3)</span></div><div class="category" data-category="cXVhbnR1bSUyMGRvdHM=">quantum dots <span class="quarto-category-count">(16)</span></div><div class="category" data-category="cXVhbnR1bSUyMHlpZWxk">quantum yield <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmFkaWF0aXZlJTIwcmF0ZXM=">radiative rates <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmV2aWV3">review <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2lsaWNvbg==">silicon <span class="quarto-category-count">(17)</span></div><div class="category" data-category="c2lsaWNvbiUyMGNhcmJpZGU=">silicon carbide <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2luZ2xlLW5hbm9jcnlzdGFsJTIwc3BlY3Ryb3Njb3B5">single-nanocrystal spectroscopy <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RydWN0dXJl">structure <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg==">surface modification <span class="quarto-category-count">(5)</span></div><div class="category" data-category="c3ludGhlc2lz">synthesis <span class="quarto-category-count">(3)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -416,7 +416,7 @@ https://badge.dimensions.ai/
 <hr class="pub-divider">
 </div>
 <div class="pub-item" data-index="4" data-categories="MjAyNCUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNsaWZldGltZXMlMkNzaWxpY29uJTJDcXVhbnR1bSUyMHlpZWxk" data-listing-date-sort="1715637600000">
-<p><span class="listing-title d-none">Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?</span> <span class="listing-author d-none"><strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Kopenec J</strong>, Morselli G; Ceroni P, <strong>Kůsová K</strong></span> <span class="listing-date d-none">May 14, 2024</span></p>
+<p><span class="listing-title d-none">Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?</span> <span class="listing-author d-none"><strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Kopenec J</strong>, Morselli G; Ceroni P, <strong>Kůsová K</strong>*</span> <span class="listing-date d-none">May 14, 2024</span></p>
 <div class="listing-categories d-none">
 <pre><code>&lt;span class="listing-category"
       onclick="window.quartoListingCategory('MjAyNA=='); return false;"&gt;2024&lt;/span&gt;
@@ -437,7 +437,7 @@ https://badge.dimensions.ai/
       onclick="window.quartoListingCategory('cXVhbnR1bSUyMHlpZWxk'); return false;"&gt;quantum yield&lt;/span&gt;</code></pre>
 </div>
 <p class="pub-citation">
-<span class="pub-authors"><strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Kopenec J</strong>, Morselli G; Ceroni P, <strong>Kůsová K</strong></span>. <span class="pub-year">2024</span>. <a href="https://doi.org/10.1039/d3na01031g" class="pub-title">Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?</a>. <em class="pub-journal">Nanoscale Adv.</em> 6(10): 2644. doi: <a href="https://doi.org/10.1039/d3na01031g" target="_blank" rel="noopener" class="pub-doi">10.1039/d3na01031g</a>.
+<span class="pub-authors"><strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Kopenec J</strong>, Morselli G; Ceroni P, <strong>Kůsová K</strong>*</span>. <span class="pub-year">2024</span>. <a href="https://doi.org/10.1039/d3na01031g" class="pub-title">Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?</a>. <em class="pub-journal">Nanoscale Adv.</em> 6(10): 2644. doi: <a href="https://doi.org/10.1039/d3na01031g" target="_blank" rel="noopener" class="pub-doi">10.1039/d3na01031g</a>.
 </p>
 <p class="pub-links">
 <span class="__dimensions_badge_embed__" data-doi="10.1039/d3na01031g" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1039/d3na01031g" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
@@ -445,7 +445,7 @@ https://badge.dimensions.ai/
 <hr class="pub-divider">
 </div>
 <div class="pub-item" data-index="5" data-categories="MjAyMyUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNsaWZldGltZXMlMkNzaWxpY29u" data-listing-date-sort="1696370400000">
-<p><span class="listing-title d-none">Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots</span> <span class="listing-author d-none"><strong>Popelář T</strong>, <strong>Galář P</strong>, <strong>Matějka F</strong>, Morselli G, Ceroni, P, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Oct 4, 2023</span></p>
+<p><span class="listing-title d-none">Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots</span> <span class="listing-author d-none"><strong>Popelář T</strong>, <strong>Galář P</strong>, <strong>Matějka F</strong>, Morselli G, Ceroni, P, <strong>Kůsová K</strong>*</span> <span class="listing-date d-none">Oct 4, 2023</span></p>
 <div class="listing-categories d-none">
 <pre><code>&lt;span class="listing-category"
       onclick="window.quartoListingCategory('MjAyMw=='); return false;"&gt;2023&lt;/span&gt;
@@ -463,7 +463,7 @@ https://badge.dimensions.ai/
       onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;</code></pre>
 </div>
 <p class="pub-citation">
-<span class="pub-authors"><strong>Popelář T</strong>, <strong>Galář P</strong>, <strong>Matějka F</strong>, Morselli G, Ceroni, P, <strong>Kůsová K</strong></span>. <span class="pub-year">2023</span>. <a href="https://doi.org/10.1021/acs.jpcc.3c05423" class="pub-title">Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots</a>. <em class="pub-journal">J. Phys. Chem. C</em> 127(41): 20426. doi: <a href="https://doi.org/10.1021/acs.jpcc.3c05423" target="_blank" rel="noopener" class="pub-doi">10.1021/acs.jpcc.3c05423</a>.
+<span class="pub-authors"><strong>Popelář T</strong>, <strong>Galář P</strong>, <strong>Matějka F</strong>, Morselli G, Ceroni, P, <strong>Kůsová K</strong>*</span>. <span class="pub-year">2023</span>. <a href="https://doi.org/10.1021/acs.jpcc.3c05423" class="pub-title">Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots</a>. <em class="pub-journal">J. Phys. Chem. C</em> 127(41): 20426. doi: <a href="https://doi.org/10.1021/acs.jpcc.3c05423" target="_blank" rel="noopener" class="pub-doi">10.1021/acs.jpcc.3c05423</a>.
 </p>
 <p class="pub-links">
 <span class="__dimensions_badge_embed__" data-doi="10.1021/acs.jpcc.3c05423" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/acs.jpcc.3c05423" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
@@ -496,23 +496,492 @@ https://badge.dimensions.ai/
 </p>
 <hr class="pub-divider">
 </div>
+<div class="pub-item" data-index="7" data-categories="MjAyMiUyQ3N5bnRoZXNpcyUyQ3NpbGljb24lMjBjYXJiaWRlJTJDbm9uLXRoZXJtYWwlMjBwbGFzbWE=" data-listing-date-sort="1643670000000">
+<p><span class="listing-title d-none">Highly spherical SiC nanoparticles grown in nonthermal plasma</span> <span class="listing-author d-none"><strong>Galář P</strong>, Stuchlík J, Muller M, Kočka J, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Feb 1, 2022</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyMg=='); return false;"&gt;2022&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3ludGhlc2lz'); return false;"&gt;synthesis&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbiUyMGNhcmJpZGU='); return false;"&gt;silicon carbide&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bm9uLXRoZXJtYWwlMjBwbGFzbWE='); return false;"&gt;non-thermal plasma&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Galář P</strong>, Stuchlík J, Muller M, Kočka J, <strong>Kůsová K</strong></span>. <span class="pub-year">2022</span>. <a href="https://doi.org/10.1002/ppap.202100127" class="pub-title">Highly spherical SiC nanoparticles grown in nonthermal plasma</a>. <em class="pub-journal">Plasma Process. Polym.</em> 19(2): e2100127. doi: <a href="https://doi.org/10.1002/ppap.202100127" target="_blank" rel="noopener" class="pub-doi">10.1002/ppap.202100127</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1002/ppap.202100127" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1002/ppap.202100127" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="8" data-categories="c2lsaWNvbiUyQ3BsYXNtYS1hY3RpdmF0ZWQlMjB3YXRlciUyQ3N1cmZhY2UlMjBtb2RpZmljYXRpb24=" data-listing-date-sort="1611183600000">
+<p><span class="listing-title d-none">Non-thermal pulsed plasma activated water: environmentally friendly way for efficient surface modification of semiconductor nanoparticles</span> <span class="listing-author d-none"><strong>Galář P</strong>, Khun J, Fučíková A, Dohnalová K, <strong>Popelář T</strong>, Matulková I, Valenta J, Scholtz V, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Jan 21, 2021</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGxhc21hLWFjdGl2YXRlZCUyMHdhdGVy'); return false;"&gt;plasma-activated water&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg=='); return false;"&gt;surface modification&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Galář P</strong>, Khun J, Fučíková A, Dohnalová K, <strong>Popelář T</strong>, Matulková I, Valenta J, Scholtz V, <strong>Kůsová K</strong></span>. <span class="pub-year">2021</span>. <a href="https://doi.org/10.1039/d0gc02619k" class="pub-title">Non-thermal pulsed plasma activated water: environmentally friendly way for efficient surface modification of semiconductor nanoparticles</a>. <em class="pub-journal">Green Chem.</em> 23(2): 898. doi: <a href="https://doi.org/10.1039/d0gc02619k" target="_blank" rel="noopener" class="pub-doi">10.1039/d0gc02619k</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1039/d0gc02619k" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1039/d0gc02619k" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="9" data-listing-date-sort="1633039200000">
+<p><span class="listing-title d-none">In-situ plasma monitoring by optical emission spectroscopy during pulsed laser deposition of doped Lu2O3</span> <span class="listing-author d-none">Irimiciuc S, More-Chevalier J, Chertpalov S, Fekete L, Novotný M, Havlová S. Poupon M, Zikmund T, <strong>Kůsová K</strong>, Lancok, J.</span> <span class="listing-date d-none">Oct 1, 2021</span></p>
+<div class="listing-categories d-none">
+
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Irimiciuc S, More-Chevalier J, Chertpalov S, Fekete L, Novotný M, Havlová S. Poupon M, Zikmund T, <strong>Kůsová K</strong>, Lancok, J.</span>. <span class="pub-year">2021</span>. <a href="https://doi.org/10.1007/s00340-021-07689-4" class="pub-title">In-situ plasma monitoring by optical emission spectroscopy during pulsed laser deposition of doped Lu2O3</a>. <em class="pub-journal">Appl. Phys. B: Lasers Opt.</em> 127(10): 140. doi: <a href="https://doi.org/10.1007/s00340-021-07689-4" target="_blank" rel="noopener" class="pub-doi">10.1007/s00340-021-07689-4</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1007/s00340-021-07689-4" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1007/s00340-021-07689-4" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="10" data-categories="c2lsaWNvbiUyQ3N1cmZhY2UlMjBtb2RpZmljYXRpb24lMkNwaG90b2x1bWluZXNjZW5jZSUyQ2xpZmV0aW1lcw==" data-listing-date-sort="1611788400000">
+<p><span class="listing-title d-none">Trap-State-Induced Becquerel Type of Photoluminescence Decay in DPA-Activated Silicon Nanocrystals</span> <span class="listing-author d-none"><strong>Kůsová, K</strong>, <strong>Popelář T</strong>, Pelant I Morselli G, Angeloni S, Ceroni P</span> <span class="listing-date d-none">Jan 28, 2021</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg=='); return false;"&gt;surface modification&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bGlmZXRpbWVz'); return false;"&gt;lifetimes&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová, K</strong>, <strong>Popelář T</strong>, Pelant I Morselli G, Angeloni S, Ceroni P</span>. <span class="pub-year">2021</span>. <a href="https://doi.org/10.1021/acs.jpcc.0c09072" class="pub-title">Trap-State-Induced Becquerel Type of Photoluminescence Decay in DPA-Activated Silicon Nanocrystals</a>. <em class="pub-journal">J Phys Chem C</em> 125(3): 2055. doi: <a href="https://doi.org/10.1021/acs.jpcc.0c09072" target="_blank" rel="noopener" class="pub-doi">10.1021/acs.jpcc.0c09072</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1021/acs.jpcc.0c09072" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/acs.jpcc.0c09072" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="11" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDREZUJTJDcmFkaWF0aXZlJTIwcmF0ZXMlMkNzdXJmYWNlJTIwbW9kaWZpY2F0aW9uJTJDZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ==" data-listing-date-sort="1597096800000">
+<p><span class="listing-title d-none">Electronic Structure Engineering Achieved via Organic Ligands in Silicon Nanocrystals</span> <span class="listing-author d-none">Dohnalová K, Hapala P, <strong>Kůsová K</strong>, Infante I</span> <span class="listing-date d-none">Aug 11, 2020</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('REZU'); return false;"&gt;DFT&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cmFkaWF0aXZlJTIwcmF0ZXM='); return false;"&gt;radiative rates&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg=='); return false;"&gt;surface modification&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Dohnalová K, Hapala P, <strong>Kůsová K</strong>, Infante I</span>. <span class="pub-year">2020</span>. <a href="https://doi.org/10.1021/acs.chemmater.0c00443" class="pub-title">Electronic Structure Engineering Achieved via Organic Ligands in Silicon Nanocrystals</a>. <em class="pub-journal">Chem Mater</em> 32(15): 6326. doi: <a href="https://doi.org/10.1021/acs.chemmater.0c00443" target="_blank" rel="noopener" class="pub-doi">10.1021/acs.chemmater.0c00443</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1021/acs.chemmater.0c00443" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/acs.chemmater.0c00443" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="12" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNsaWZldGltZXMlMkNwbGFzbWEtYWN0aXZhdGVkJTIwd2F0ZXI=" data-listing-date-sort="1590962400000">
+<p><span class="listing-title d-none">The red and blue luminescence in silicon nanocrystals with an oxidized, nitrogen-containing shell</span> <span class="listing-author d-none"><strong>Galář P</strong>, <strong>Popelář T</strong>, Khun J, Matulková I, Němec I, Newell K, Michalcová A, Scholtz V, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Jun 1, 2020</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bGlmZXRpbWVz'); return false;"&gt;lifetimes&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGxhc21hLWFjdGl2YXRlZCUyMHdhdGVy'); return false;"&gt;plasma-activated water&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Galář P</strong>, <strong>Popelář T</strong>, Khun J, Matulková I, Němec I, Newell K, Michalcová A, Scholtz V, <strong>Kůsová K</strong></span>. <span class="pub-year">2020</span>. <a href="https://doi.org/10.1039/c9fd00092e" class="pub-title">The red and blue luminescence in silicon nanocrystals with an oxidized, nitrogen-containing shell</a>. <em class="pub-journal">Faraday Discuss.</em> 222: 240. doi: <a href="https://doi.org/10.1039/c9fd00092e" target="_blank" rel="noopener" class="pub-doi">10.1039/c9fd00092e</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1039/c9fd00092e" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1039/c9fd00092e" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="13" data-categories="cGhvdG9sdW1pbmVzY2VuY2UlMkNsaWZldGltZXMlMkNtZXRob2RvbG9neQ==" data-listing-date-sort="1558389600000">
+<p><span class="listing-title d-none">On the importance of onset times and multiple-wavelength analysis of photoluminescence decays</span> <span class="listing-author d-none"><strong>Kusova K</strong>, <strong>Popelář T</strong></span> <span class="listing-date d-none">May 21, 2019</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bGlmZXRpbWVz'); return false;"&gt;lifetimes&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bWV0aG9kb2xvZ3k='); return false;"&gt;methodology&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kusova K</strong>, <strong>Popelář T</strong></span>. <span class="pub-year">2019</span>. <a href="https://doi.org/10.1063/1.5097065" class="pub-title">On the importance of onset times and multiple-wavelength analysis of photoluminescence decays</a>. <em class="pub-journal">J. Appl. Phys.</em> 125(19): 193103. doi: <a href="https://doi.org/10.1063/1.5097065" target="_blank" rel="noopener" class="pub-doi">10.1063/1.5097065</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1063/1.5097065" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1063/1.5097065" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="14" data-categories="c2lsaWNvbiUyQ2dlcm1hbml1bSUyQ2xhc2Vy" data-listing-date-sort="1575154800000">
+<p><span class="listing-title d-none">Towards a Germanium and Silicon Laser: The History and the Present</span> <span class="listing-author d-none">Pelant I, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Dec 1, 2019</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('Z2VybWFuaXVt'); return false;"&gt;germanium&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bGFzZXI='); return false;"&gt;laser&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Pelant I, <strong>Kůsová K</strong></span>. <span class="pub-year">2019</span>. <a href="https://doi.org/10.3390/cryst9120624" class="pub-title">Towards a Germanium and Silicon Laser: The History and the Present</a>. <em class="pub-journal">Crystals</em> 9(12): 624. doi: <a href="https://doi.org/10.3390/cryst9120624" target="_blank" rel="noopener" class="pub-doi">10.3390/cryst9120624</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.3390/cryst9120624" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.3390/cryst9120624" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="15" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDc3RydWN0dXJlJTJDZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ==" data-listing-date-sort="1523397600000">
+<p><span class="listing-title d-none">Silicon Nanocrystals: From Indirect to Direct Bandgap</span> <span class="listing-author d-none"><strong>Kůsová K</strong></span> <span class="listing-date d-none">Apr 11, 2018</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3RydWN0dXJl'); return false;"&gt;structure&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong></span>. <span class="pub-year">2018</span>. <a href="https://doi.org/10.1002/pssa.201700718" class="pub-title">Silicon Nanocrystals: From Indirect to Direct Bandgap</a>. <em class="pub-journal">Phys Stat Solidi A</em> 215(7): 1700718. doi: <a href="https://doi.org/10.1002/pssa.201700718" target="_blank" rel="noopener" class="pub-doi">10.1002/pssa.201700718</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1002/pssa.201700718" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1002/pssa.201700718" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-<div class="hidden quarto-markdown-envelope-contents" data-render-id="cGlwZWxpbmUtbGlzdGluZy1wZWVyLXJldmlld2Vk">
+<div class="hidden quarto-markdown-envelope-contents" data-render-id="cGlwZWxpbmUtbGlzdGluZy1vbGRlcg==">
 <div class="pub-listing list">
+<div class="pub-item" data-index="0" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDc2luZ2xlLW5hbm9jcnlzdGFsJTIwc3BlY3Ryb3Njb3B5" data-listing-date-sort="1443650400000">
+<p><span class="listing-title d-none">Bright trions in direct-bandgap silicon nanocrystals revealed by low-temperature single-nanocrystal spectroscopy</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Pelant I, Valenta J</span> <span class="listing-date d-none">Oct 1, 2015</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
 
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2luZ2xlLW5hbm9jcnlzdGFsJTIwc3BlY3Ryb3Njb3B5'); return false;"&gt;single-nanocrystal spectroscopy&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Pelant I, Valenta J</span>. <span class="pub-year">2015</span>. <a href="https://doi.org/10.1038/lsa.2015.109" class="pub-title">Bright trions in direct-bandgap silicon nanocrystals revealed by low-temperature single-nanocrystal spectroscopy</a>. <em class="pub-journal">Light Sci Appl</em> 4: e336. doi: <a href="https://doi.org/10.1038/lsa.2015.109" target="_blank" rel="noopener" class="pub-doi">10.1038/lsa.2015.109</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1038/lsa.2015.109" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1038/lsa.2015.109" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="1" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcmV2aWV3" data-listing-date-sort="1398808800000">
+<p><span class="listing-title d-none">Silicon quantum dots: surface matters</span> <span class="listing-author d-none">Dohnalova K, Gregorkiewicz T, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Apr 30, 2014</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cmV2aWV3'); return false;"&gt;review&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Dohnalova K, Gregorkiewicz T, <strong>Kůsová K</strong></span>. <span class="pub-year">2014</span>. <a href="https://doi.org/10.1088/0953-8984/26/17/173201" class="pub-title">Silicon quantum dots: surface matters</a>. <em class="pub-journal">J. Phys. Condens. Matter.</em> 26(17): 173201. doi: <a href="https://doi.org/10.1088/0953-8984/26/17/173201" target="_blank" rel="noopener" class="pub-doi">10.1088/0953-8984/26/17/173201</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1088/0953-8984/26/17/173201" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1088/0953-8984/26/17/173201" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="2" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNlbGVjdHJvbmljJTIwc3RydWN0dXJl" data-listing-date-sort="1396303200000">
+<p><span class="listing-title d-none">Direct Bandgap Silicon: Tensile-Strained Silicon Nanocrystals</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Hapala P, Valenta J, Jelínek P, Cibulka O, Ondič L, Pelant I</span> <span class="listing-date d-none">Apr 1, 2014</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Hapala P, Valenta J, Jelínek P, Cibulka O, Ondič L, Pelant I</span>. <span class="pub-year">2014</span>. <a href="https://doi.org/10.1002/admi.201300042" class="pub-title">Direct Bandgap Silicon: Tensile-Strained Silicon Nanocrystals</a>. <em class="pub-journal">Adv. Mater. Interfaces</em> 1(2): 1300042. doi: <a href="https://doi.org/10.1002/admi.201300042" target="_blank" rel="noopener" class="pub-doi">10.1002/admi.201300042</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1002/admi.201300042" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1002/admi.201300042" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="3" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDZWxlY3Ryb25pYyUyMHN0cnVjdHVyZSUyQ0RGVA==" data-listing-date-sort="1368136800000">
+<p><span class="listing-title d-none">Theoretical analysis of electronic band structure of 2- to 3-nm Si nanocrystals</span> <span class="listing-author d-none">Hapala P, <strong>Kůsová K</strong>, Pelant I, Jelínek P</span> <span class="listing-date d-none">May 10, 2013</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('REZU'); return false;"&gt;DFT&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Hapala P, <strong>Kůsová K</strong>, Pelant I, Jelínek P</span>. <span class="pub-year">2013</span>. <a href="https://doi.org/10.1103/PhysRevB.87.195420" class="pub-title">Theoretical analysis of electronic band structure of 2- to 3-nm Si nanocrystals</a>. <em class="pub-journal">Phys Rev B</em> 87(19): 195420. doi: <a href="https://doi.org/10.1103/PhysRevB.87.195420" target="_blank" rel="noopener" class="pub-doi">10.1103/PhysRevB.87.195420</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevB.87.195420" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1103/PhysRevB.87.195420" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="4" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNlbGVjdHJvbmljJTIwc3RydWN0dXJl" data-listing-date-sort="1349042400000">
+<p><span class="listing-title d-none">Luminescence of free-standing versus matrix-embedded oxide-passivated silicon nanocrystals: The role of matrix-induced strain</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Ondič L, Klimešová E, Herynková K, Pelant I, Daniš S, Valenta J, Gallart M, Ziegler M, Hoenerlage B, Gilliot P</span> <span class="listing-date d-none">Oct 1, 2012</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Ondič L, Klimešová E, Herynková K, Pelant I, Daniš S, Valenta J, Gallart M, Ziegler M, Hoenerlage B, Gilliot P</span>. <span class="pub-year">2012</span>. <a href="https://doi.org/10.1063/1.4756696" class="pub-title">Luminescence of free-standing versus matrix-embedded oxide-passivated silicon nanocrystals: The role of matrix-induced strain</a>. <em class="pub-journal">Appl Phys Lett</em> 101(14): 143101. doi: <a href="https://doi.org/10.1063/1.4756696" target="_blank" rel="noopener" class="pub-doi">10.1063/1.4756696</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1063/1.4756696" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1063/1.4756696" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="5" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNlbGVjdHJvbmljJTIwc3RydWN0dXJl" data-listing-date-sort="1280613600000">
+<p><span class="listing-title d-none">Brightly Luminescent Organically Capped Silicon Nanocrystals Fabricated at Room Temperature and Atmospheric Pressure</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Cibulka O, Dohnalová K, Pelant I, Valenta J, Fučíková A, Žídek K, Lang J, Englich J, Matějka P, Štěpánek P, Bakardjieva S</span> <span class="listing-date d-none">Aug 1, 2010</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Cibulka O, Dohnalová K, Pelant I, Valenta J, Fučíková A, Žídek K, Lang J, Englich J, Matějka P, Štěpánek P, Bakardjieva S</span>. <span class="pub-year">2010</span>. <a href="https://doi.org/10.1021/nn1005182" class="pub-title">Brightly Luminescent Organically Capped Silicon Nanocrystals Fabricated at Room Temperature and Atmospheric Pressure</a>. <em class="pub-journal">ACS Nano</em> 4(8): 4495. doi: <a href="https://doi.org/10.1021/nn1005182" target="_blank" rel="noopener" class="pub-doi">10.1021/nn1005182</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1021/nn1005182" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/nn1005182" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div>
 
 </div>
-<section id="peer-reviewed-journal-papers" class="level2">
-<h2 class="anchored" data-anchor-id="peer-reviewed-journal-papers">Peer-reviewed Journal Papers</h2>
-<div id="listing-peer-reviewed" class="quarto-listing quarto-listing-container-custom">
+</div>
+<section id="selected-older-publications" class="level2">
+<h2 class="anchored" data-anchor-id="selected-older-publications">Selected older publications</h2>
+<div id="listing-older" class="quarto-listing quarto-listing-container-custom">
 <div class="pub-listing list">
+<div class="pub-item" data-index="0" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDc2luZ2xlLW5hbm9jcnlzdGFsJTIwc3BlY3Ryb3Njb3B5" data-listing-date-sort="1443650400000">
+<p><span class="listing-title d-none">Bright trions in direct-bandgap silicon nanocrystals revealed by low-temperature single-nanocrystal spectroscopy</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Pelant I, Valenta J</span> <span class="listing-date d-none">Oct 1, 2015</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
 
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2luZ2xlLW5hbm9jcnlzdGFsJTIwc3BlY3Ryb3Njb3B5'); return false;"&gt;single-nanocrystal spectroscopy&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Pelant I, Valenta J</span>. <span class="pub-year">2015</span>. <a href="https://doi.org/10.1038/lsa.2015.109" class="pub-title">Bright trions in direct-bandgap silicon nanocrystals revealed by low-temperature single-nanocrystal spectroscopy</a>. <em class="pub-journal">Light Sci Appl</em> 4: e336. doi: <a href="https://doi.org/10.1038/lsa.2015.109" target="_blank" rel="noopener" class="pub-doi">10.1038/lsa.2015.109</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1038/lsa.2015.109" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1038/lsa.2015.109" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="1" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcmV2aWV3" data-listing-date-sort="1398808800000">
+<p><span class="listing-title d-none">Silicon quantum dots: surface matters</span> <span class="listing-author d-none">Dohnalova K, Gregorkiewicz T, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Apr 30, 2014</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cmV2aWV3'); return false;"&gt;review&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Dohnalova K, Gregorkiewicz T, <strong>Kůsová K</strong></span>. <span class="pub-year">2014</span>. <a href="https://doi.org/10.1088/0953-8984/26/17/173201" class="pub-title">Silicon quantum dots: surface matters</a>. <em class="pub-journal">J. Phys. Condens. Matter.</em> 26(17): 173201. doi: <a href="https://doi.org/10.1088/0953-8984/26/17/173201" target="_blank" rel="noopener" class="pub-doi">10.1088/0953-8984/26/17/173201</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1088/0953-8984/26/17/173201" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1088/0953-8984/26/17/173201" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="2" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNlbGVjdHJvbmljJTIwc3RydWN0dXJl" data-listing-date-sort="1396303200000">
+<p><span class="listing-title d-none">Direct Bandgap Silicon: Tensile-Strained Silicon Nanocrystals</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Hapala P, Valenta J, Jelínek P, Cibulka O, Ondič L, Pelant I</span> <span class="listing-date d-none">Apr 1, 2014</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Hapala P, Valenta J, Jelínek P, Cibulka O, Ondič L, Pelant I</span>. <span class="pub-year">2014</span>. <a href="https://doi.org/10.1002/admi.201300042" class="pub-title">Direct Bandgap Silicon: Tensile-Strained Silicon Nanocrystals</a>. <em class="pub-journal">Adv. Mater. Interfaces</em> 1(2): 1300042. doi: <a href="https://doi.org/10.1002/admi.201300042" target="_blank" rel="noopener" class="pub-doi">10.1002/admi.201300042</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1002/admi.201300042" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1002/admi.201300042" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="3" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDZWxlY3Ryb25pYyUyMHN0cnVjdHVyZSUyQ0RGVA==" data-listing-date-sort="1368136800000">
+<p><span class="listing-title d-none">Theoretical analysis of electronic band structure of 2- to 3-nm Si nanocrystals</span> <span class="listing-author d-none">Hapala P, <strong>Kůsová K</strong>, Pelant I, Jelínek P</span> <span class="listing-date d-none">May 10, 2013</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('REZU'); return false;"&gt;DFT&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors">Hapala P, <strong>Kůsová K</strong>, Pelant I, Jelínek P</span>. <span class="pub-year">2013</span>. <a href="https://doi.org/10.1103/PhysRevB.87.195420" class="pub-title">Theoretical analysis of electronic band structure of 2- to 3-nm Si nanocrystals</a>. <em class="pub-journal">Phys Rev B</em> 87(19): 195420. doi: <a href="https://doi.org/10.1103/PhysRevB.87.195420" target="_blank" rel="noopener" class="pub-doi">10.1103/PhysRevB.87.195420</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevB.87.195420" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1103/PhysRevB.87.195420" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="4" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNlbGVjdHJvbmljJTIwc3RydWN0dXJl" data-listing-date-sort="1349042400000">
+<p><span class="listing-title d-none">Luminescence of free-standing versus matrix-embedded oxide-passivated silicon nanocrystals: The role of matrix-induced strain</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Ondič L, Klimešová E, Herynková K, Pelant I, Daniš S, Valenta J, Gallart M, Ziegler M, Hoenerlage B, Gilliot P</span> <span class="listing-date d-none">Oct 1, 2012</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Ondič L, Klimešová E, Herynková K, Pelant I, Daniš S, Valenta J, Gallart M, Ziegler M, Hoenerlage B, Gilliot P</span>. <span class="pub-year">2012</span>. <a href="https://doi.org/10.1063/1.4756696" class="pub-title">Luminescence of free-standing versus matrix-embedded oxide-passivated silicon nanocrystals: The role of matrix-induced strain</a>. <em class="pub-journal">Appl Phys Lett</em> 101(14): 143101. doi: <a href="https://doi.org/10.1063/1.4756696" target="_blank" rel="noopener" class="pub-doi">10.1063/1.4756696</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1063/1.4756696" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1063/1.4756696" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="5" data-categories="c2lsaWNvbiUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNlbGVjdHJvbmljJTIwc3RydWN0dXJl" data-listing-date-sort="1280613600000">
+<p><span class="listing-title d-none">Brightly Luminescent Organically Capped Silicon Nanocrystals Fabricated at Room Temperature and Atmospheric Pressure</span> <span class="listing-author d-none"><strong>Kůsová K</strong>, Cibulka O, Dohnalová K, Pelant I, Valenta J, Fučíková A, Žídek K, Lang J, Englich J, Matějka P, Štěpánek P, Bakardjieva S</span> <span class="listing-date d-none">Aug 1, 2010</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZWxlY3Ryb25pYyUyMHN0cnVjdHVyZQ=='); return false;"&gt;electronic structure&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>, Cibulka O, Dohnalová K, Pelant I, Valenta J, Fučíková A, Žídek K, Lang J, Englich J, Matějka P, Štěpánek P, Bakardjieva S</span>. <span class="pub-year">2010</span>. <a href="https://doi.org/10.1021/nn1005182" class="pub-title">Brightly Luminescent Organically Capped Silicon Nanocrystals Fabricated at Room Temperature and Atmospheric Pressure</a>. <em class="pub-journal">ACS Nano</em> 4(8): 4495. doi: <a href="https://doi.org/10.1021/nn1005182" target="_blank" rel="noopener" class="pub-doi">10.1021/nn1005182</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1021/nn1005182" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/nn1005182" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
+<div id="quarto-meta-markdown" class="hidden">
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGF0aXRsZQ==">Publications – Si Group</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLXR3aXR0ZXJjYXJkdGl0bGU=">Publications – Si Group</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nY2FyZHRpdGxl">Publications – Si Group</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGFzaXRlbmFtZQ==">Si Group</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nc2l0ZW5hbWU=">Si Group</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLXR3aXR0ZXJjYXJkZGVzYw==">Quarto Academic Website Template adapted by Dr.&nbsp;Gang He</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nY2FyZGRkZXNj">Quarto Academic Website Template adapted by Dr.&nbsp;Gang He</span></p>
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGFzaXRlZGVzYw==">Quarto Academic Website Template adapted by Dr.&nbsp;Gang He</span></p>
+</div>
 </div>
 <!-- 
 AddToAny check more: https://www.addtoany.com/buttons/for/website 
@@ -526,6 +995,22 @@ https://quarto.org/docs/authoring/includes.html
 
 
 </section></main></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

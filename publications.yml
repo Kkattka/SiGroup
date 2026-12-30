@@ -50,7 +50,7 @@
   categories: [2025, quantum dots, photoluminescence, photoluminescence quantum yield, methodology]
 
 - section: Publications
-  authors: "**Popelář T**, **Matějka F**, **Kopenec J**, Morselli G; Ceroni P, **Kůsová K**"
+  authors: "**Popelář T**, **Matějka F**, **Kopenec J**, Morselli G; Ceroni P, **Kůsová K**\\*"
   year: 2024
   date: MAY 14 2024
   title: Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?
@@ -63,7 +63,7 @@
   categories: [2024, quantum dots, photoluminescence, lifetimes, silicon, quantum yield]
 
 - section: Publications
-  authors: "**Popelář T**, **Galář P**, **Matějka F**, Morselli G, Ceroni, P, **Kůsová K**"
+  authors: "**Popelář T**, **Galář P**, **Matějka F**, Morselli G, Ceroni, P, **Kůsová K**\\*"
   year: 2023
   date: OCT 4 2023
   title: Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots
@@ -87,3 +87,196 @@
   pages: 45619
   doi: 10.1088/1402-4896/acc48e
   categories: [2023, quantum dots, photoluminescence, plasma-activated water, surface modification]
+
+- section: Publications
+  authors: "**Galář P**, Stuchlík J, Muller M, Kočka J, **Kůsová K**"
+  year: 2022
+  date: FEB 2022
+  title: Highly spherical SiC nanoparticles grown in nonthermal plasma
+  path: "https://doi.org/10.1002/ppap.202100127"
+  journal: Plasma Process. Polym.
+  volume: 19
+  issue: 2
+  pages: e2100127
+  doi: 10.1002/ppap.202100127
+  categories: [2022, synthesis, silicon carbide, non-thermal plasma]
+
+- section: Publications
+  authors: "**Galář P**, Khun J, Fučíková A, Dohnalová K, **Popelář T**, Matulková I, Valenta J, Scholtz V, **Kůsová K**"
+  year: 2021
+  date: JAN 21 2021
+  title: "Non-thermal pulsed plasma activated water: environmentally friendly way for efficient surface modification of semiconductor nanoparticles"
+  path: "https://doi.org/10.1039/d0gc02619k"
+  journal: Green Chem.
+  volume: 23
+  issue: 2
+  pages: 898
+  doi: 10.1039/d0gc02619k
+  categories: [silicon, plasma-activated water, surface modification]
+
+- section: Publications
+  authors: "Irimiciuc S, More-Chevalier J, Chertpalov S, Fekete L, Novotný M, Havlová S. Poupon M, Zikmund T, **Kůsová K**, Lancok, J."
+  year: 2021
+  date: OCT 2021
+  title: In-situ plasma monitoring by optical emission spectroscopy during pulsed laser deposition of doped Lu2O3
+  path: "https://doi.org/10.1007/s00340-021-07689-4"
+  journal: "Appl. Phys. B: Lasers Opt."
+  volume: 127
+  issue: 10
+  pages: 140
+  doi: 10.1007/s00340-021-07689-4
+
+- section: Publications
+  authors: "**Kůsová, K**, **Popelář T**, Pelant I Morselli G, Angeloni S, Ceroni P"
+  year: 2021
+  date: JAN 28 2021
+  title: Trap-State-Induced Becquerel Type of Photoluminescence Decay in DPA-Activated Silicon Nanocrystals
+  path: "https://doi.org/10.1021/acs.jpcc.0c09072"
+  journal: J Phys Chem C
+  volume: 125
+  issue: 3
+  pages: 2055
+  doi: 10.1021/acs.jpcc.0c09072
+  categories: [silicon, surface modification, photoluminescence, lifetimes]
+
+- section: Publications
+  authors: "Dohnalová K, Hapala P, **Kůsová K**, Infante I"
+  year: 2020
+  date: AUG 11 2020
+  title: Electronic Structure Engineering Achieved via Organic Ligands in Silicon Nanocrystals
+  path: "https://doi.org/10.1021/acs.chemmater.0c00443"
+  journal: Chem Mater
+  volume: 32
+  issue: 15
+  pages: 6326
+  doi: 10.1021/acs.chemmater.0c00443
+  categories: [silicon, quantum dots, DFT, radiative rates, surface modification, electronic structure]
+
+- section: Publications
+  authors: "**Galář P**, **Popelář T**, Khun J, Matulková I, Němec I, Newell K, Michalcová A, Scholtz V, **Kůsová K**"
+  year: 2020
+  date: JUN 1 2020
+  title: "The red and blue luminescence in silicon nanocrystals with an oxidized, nitrogen-containing shell"
+  path: "https://doi.org/10.1039/c9fd00092e"
+  journal: Faraday Discuss.
+  volume: 222
+  issue: 0
+  pages: 240
+  doi: 10.1039/c9fd00092e
+  categories: [silicon, quantum dots, photoluminescence, lifetimes, plasma-activated water]
+
+- section: Publications
+  authors: "**Kusova K**, **Popelář T**"
+  year: 2019
+  date: MAY 21 2019
+  title: On the importance of onset times and multiple-wavelength analysis of photoluminescence decays
+  path: "https://doi.org/10.1063/1.5097065"
+  journal: J. Appl. Phys.
+  volume: 125
+  issue: 19
+  pages: 193103
+  doi: 10.1063/1.5097065
+  categories: [photoluminescence, lifetimes, methodology]
+
+- section: Publications
+  authors: "Pelant I, **Kůsová K**"
+  year: 2019
+  date: DEC 2019
+  title: "Towards a Germanium and Silicon Laser: The History and the Present"
+  path: "https://doi.org/10.3390/cryst9120624"
+  journal: Crystals
+  volume: 9
+  issue: 12
+  pages: 624
+  doi: 10.3390/cryst9120624
+  categories: [silicon, germanium, laser]
+
+- section: Publications
+  authors: "**Kůsová K**"
+  year: 2018
+  date: APR 11 2018
+  title: "Silicon Nanocrystals: From Indirect to Direct Bandgap"
+  path: "https://doi.org/10.1002/pssa.201700718"
+  journal: Phys Stat Solidi A
+  volume: 215
+  issue: 7
+  pages: 1700718
+  doi: 10.1002/pssa.201700718
+  categories: [silicon, quantum dots, structure, electronic structure]
+
+- section: Older Publications
+  authors: "**Kůsová K**, Pelant I, Valenta J"
+  year: 2015
+  date: OCT 2015
+  title: Bright trions in direct-bandgap silicon nanocrystals revealed by low-temperature single-nanocrystal spectroscopy
+  path: "https://doi.org/10.1038/lsa.2015.109"
+  journal: Light Sci Appl
+  volume: 4
+  pages: e336
+  doi: 10.1038/lsa.2015.109
+  categories: [silicon, quantum dots, single-nanocrystal spectroscopy]
+
+- section: Older Publications
+  authors: "Dohnalova K, Gregorkiewicz T, **Kůsová K**"
+  year: 2014
+  date: APR 30 2014
+  title: "Silicon quantum dots: surface matters"
+  path: "https://doi.org/10.1088/0953-8984/26/17/173201"
+  journal: J. Phys. Condens. Matter.
+  volume: 26
+  issue: 17
+  pages: 173201
+  doi: 10.1088/0953-8984/26/17/173201
+  categories: [silicon, quantum dots, review]
+
+- section: Older Publications
+  authors: "**Kůsová K**, Hapala P, Valenta J, Jelínek P, Cibulka O, Ondič L, Pelant I"
+  year: 2014
+  date: APR 2014
+  title: "Direct Bandgap Silicon: Tensile-Strained Silicon Nanocrystals"
+  path: "https://doi.org/10.1002/admi.201300042"
+  journal: Adv. Mater. Interfaces
+  volume: 1
+  issue: 2
+  pages: 1300042
+  doi: 10.1002/admi.201300042
+  categories: [silicon, quantum dots, photoluminescence, electronic structure]
+
+- section: Older Publications
+  authors: "Hapala P, **Kůsová K**, Pelant I, Jelínek P"
+  year: 2013
+  date: MAY 10 2013
+  title: Theoretical analysis of electronic band structure of 2- to 3-nm Si nanocrystals
+  path: "https://doi.org/10.1103/PhysRevB.87.195420"
+  journal: Phys Rev B
+  volume: 87
+  issue: 19
+  pages: 195420
+  doi: 10.1103/PhysRevB.87.195420
+  categories: [silicon, quantum dots, electronic structure, DFT]
+
+- section: Older Publications
+  authors: "**Kůsová K**, Ondič L,  Klimešová E, Herynková K, Pelant I, Daniš S, Valenta J, Gallart M, Ziegler M, Hoenerlage B, Gilliot P"
+  year: 2012
+  date: OCT 1 2012
+  title: "Luminescence of free-standing versus matrix-embedded oxide-passivated silicon nanocrystals: The role of matrix-induced strain"
+  path: "https://doi.org/10.1063/1.4756696"
+  journal: Appl Phys Lett
+  volume: 101
+  issue: 14
+  pages: 143101
+  doi: 10.1063/1.4756696
+  categories: [silicon, quantum dots, photoluminescence, electronic structure]
+
+- section: Older Publications
+  authors: "**Kůsová K**, Cibulka O, Dohnalová K, Pelant I, Valenta J, Fučíková A, Žídek K, Lang J, Englich J, Matějka P, Štěpánek P, Bakardjieva S"
+  year: 2010
+  date: AUG 2010
+  title: Brightly Luminescent Organically Capped Silicon Nanocrystals Fabricated at Room Temperature and Atmospheric Pressure
+  path: "https://doi.org/10.1021/nn1005182"
+  journal: ACS Nano
+  volume: 4
+  issue: 8
+  pages: 4495
+  doi: 10.1021/nn1005182
+  categories: [silicon, quantum dots, photoluminescence, electronic structure]
