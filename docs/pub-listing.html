@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a52cdcba1c7722ef846a2dbe9ec3e2c1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-40d72164a36b1f47e9d70c311e0b4789.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -82,20 +82,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-selected-work .list');
+    const listingTargetEl = window.document.querySelector('#listing-publications .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-section','listing-authors','listing-year','listing-date','listing-title','listing-journal','listing-volume','listing-pages','listing-doi','listing-preprint','listing-shareit','listing-github','listing-data','listing-highlycited','listing-hotpaper','listing-awards','listing-mediacoverage','listing-invitedpresentation','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-section','listing-authors','listing-year','listing-title','listing-journal','listing-volume','listing-issue','listing-pages','listing-doi','listing-categories','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-section","listing-authors","listing-year","listing-date","listing-title","listing-journal","listing-volume","listing-pages","listing-doi","listing-preprint","listing-shareit","listing-github","listing-data","listing-highlycited","listing-hotpaper","listing-awards","listing-mediacoverage","listing-invitedpresentation","listing-categories"],
+      searchColumns: ["listing-section","listing-authors","listing-year","listing-title","listing-journal","listing-volume","listing-issue","listing-pages","listing-doi","listing-categories","listing-date"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-selected-work'] = new List('listing-selected-work', options);
+    window['quarto-listings']['listing-publications'] = new List('listing-publications', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -111,9 +111,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-authors','listing-year','listing-date','listing-title','listing-journal','listing-volume','listing-issue','listing-pages','listing-doi','listing-pdf','listing-supplemental','listing-github','listing-highlycited','listing-mediacoverage','listing-invitedpresentation','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-authors","listing-year","listing-date","listing-title","listing-journal","listing-volume","listing-issue","listing-pages","listing-doi","listing-pdf","listing-supplemental","listing-github","listing-highlycited","listing-mediacoverage","listing-invitedpresentation","listing-categories"],
+      searchColumns: [],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -187,11 +187,9 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="pub-listing.css">
 <meta property="og:title" content="Publications – Si Group">
-<meta property="og:description" content="Quarto Academic Website Template adapted by Dr.&nbsp;Gang He">
 <meta property="og:image" content="https://quarto.org/quarto.png">
 <meta property="og:site_name" content="Si Group">
 <meta name="twitter:title" content="Publications – Si Group">
-<meta name="twitter:description" content="Quarto Academic Website Template adapted by Dr.&nbsp;Gang He">
 <meta name="twitter:image" content="https://quarto.org/quarto.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -269,11 +267,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#selected-work" id="toc-selected-work" class="nav-link active" data-scroll-target="#selected-work">Selected Work</a></li>
-  <li><a href="#peer-reviewed-journal-papers" id="toc-peer-reviewed-journal-papers" class="nav-link" data-scroll-target="#peer-reviewed-journal-papers">Peer-reviewed Journal Papers</a></li>
+  <li><a href="#peer-reviewed-journal-papers" id="toc-peer-reviewed-journal-papers" class="nav-link active" data-scroll-target="#peer-reviewed-journal-papers">Peer-reviewed Journal Papers</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="MjAyMA==">2020 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="MjAyMg==">2022 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YXdhcmQ=">award <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2hpbmE=">china <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2VybWFueQ==">germany <span class="quarto-category-count">(1)</span></div><div class="category" data-category="aGlnaGx5LWNpdGVk">highly-cited <span class="quarto-category-count">(2)</span></div><div class="category" data-category="aG90LXBhcGVy">hot-paper <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmF0dXJlLXNlcmllcw==">nature-series <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cGVlci1yZXZpZXdlZA==">peer-reviewed <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cG93ZXItc3lzdGVt">power-system <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2VsZWN0ZWQ=">selected <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c29sYXI=">solar <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3RvcmFnZQ==">storage <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3VwcGx5LWNoYWlu">supply-chain <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3dpdGNoLWNoaW5h">switch-china <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dW5pdGVkLXN0YXRlcw==">united-states <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2luZA==">wind <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(7)</span></div><div class="category" data-category="MjAyMw==">2023 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="MjAyNA==">2024 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="MjAyNQ==">2025 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="MjAyNg==">2026 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YmF0dGVyaWVz">batteries <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZmFjZXRpbmc=">faceting <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGlmZXRpbWVz">lifetimes <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bWV0aG9kb2xvZ3k=">methodology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGhvdG9sdW1pbmVzY2VuY2U=">photoluminescence <span class="quarto-category-count">(5)</span></div><div class="category" data-category="cGhvdG9sdW1pbmVzY2VuY2UlMjBxdWFudHVtJTIweWllbGQ=">photoluminescence quantum yield <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cGxhc21hLWFjdGl2YXRlZCUyMHdhdGVy">plasma-activated water <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cXVhbnR1bSUyMGRvdHM=">quantum dots <span class="quarto-category-count">(7)</span></div><div class="category" data-category="cXVhbnR1bSUyMHlpZWxk">quantum yield <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2lsaWNvbg==">silicon <span class="quarto-category-count">(5)</span></div><div class="category" data-category="c3RydWN0dXJl">structure <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg==">surface modification <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3ludGhlc2lz">synthesis <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -309,64 +306,193 @@ https://badge.dimensions.ai/
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 <script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
 <script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
-<p>Note: * corresponding author; <img src="https://drganghe.github.io/files/images/highly-cited-paper-badge.png" title="ESI Highly Cited Paper" class="img-fluid" alt="Highly cited paper" width="20"> ESI <a href="https://webofscience.help.clarivate.com/en-us/Content/esi-highly-cited-papers.html">Highly Cited Paper</a> (top 1%); <img src="https://drganghe.github.io/files/images/hot-paper-badge.png" title="ESI Hot Paper" class="img-fluid" alt="Hot paper" width="20"> ESI <a href="https://webofscience.help.clarivate.com/en-us/Content/esi-hot-papers.html">Hot Paper</a> (top 0.1%)</p>
-<section id="selected-work" class="level2">
-<h2 class="anchored" data-anchor-id="selected-work">Selected Work</h2>
-<div id="listing-selected-work" class="quarto-listing quarto-listing-container-custom">
+<div id="listing-publications" class="quarto-listing quarto-listing-container-custom">
 <div class="pub-listing list">
-<div class="pub-item" data-index="0" data-categories="MjAyMiUyQ3NlbGVjdGVkJTJDcGVlci1yZXZpZXdlZCUyQ2F3YXJkJTJDaGlnaGx5LWNpdGVkJTJDaG90LXBhcGVyJTJDbmF0dXJlLXNlcmllcyUyQ3N1cHBseS1jaGFpbiUyQ3NvbGFyJTJDdW5pdGVkLXN0YXRlcyUyQ2NoaW5hJTJDZ2VybWFueQ==" data-listing-date-sort="1666735200000">
-<p><span class="listing-title d-none">Quantifying the Cost Savings of Global Solar Photovoltaic Supply Chains</span> <span class="listing-author d-none">Helveston, John, <strong>Gang He</strong>*, and Michael Davidson</span> <span class="listing-date d-none">Oct 26, 2022</span></p>
+<div class="pub-item" data-index="0" data-categories="MjAyNiUyQ2JhdHRlcmllcyUyQ3F1YW50dW0lMjBkb3RzJTJDc2lsaWNvbg==">
+<p><span class="listing-title d-none">Green and scalable surface functionalization of silicon quantum dots using water-soluble organic acids for sustainable hybrid materials</span> <span class="listing-author d-none"><strong>Galář P</strong>*, Čandová G, <strong>Matějka F</strong>, Hassouna F, Laachachi A, Sajdl P, <strong>Kůsová K</strong></span> <span class="listing-date d-none">2026-01-01</span></p>
 <div class="listing-categories d-none">
 <pre><code>&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('MjAyMg=='); return false;"&gt;2022&lt;/span&gt;
+      onclick="window.quartoListingCategory('MjAyNg=='); return false;"&gt;2026&lt;/span&gt;
 
 &lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c2VsZWN0ZWQ='); return false;"&gt;selected&lt;/span&gt;
+      onclick="window.quartoListingCategory('YmF0dGVyaWVz'); return false;"&gt;batteries&lt;/span&gt;
 
 &lt;span class="listing-category"
-      onclick="window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;"&gt;peer-reviewed&lt;/span&gt;
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
 
 &lt;span class="listing-category"
-      onclick="window.quartoListingCategory('YXdhcmQ='); return false;"&gt;award&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('aGlnaGx5LWNpdGVk'); return false;"&gt;highly-cited&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('aG90LXBhcGVy'); return false;"&gt;hot-paper&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('bmF0dXJlLXNlcmllcw=='); return false;"&gt;nature-series&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c3VwcGx5LWNoYWlu'); return false;"&gt;supply-chain&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c29sYXI='); return false;"&gt;solar&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('dW5pdGVkLXN0YXRlcw=='); return false;"&gt;united-states&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('Y2hpbmE='); return false;"&gt;china&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('Z2VybWFueQ=='); return false;"&gt;germany&lt;/span&gt;</code></pre>
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;</code></pre>
 </div>
 <p class="pub-citation">
-<span class="pub-authors">Helveston, John, <strong>Gang He</strong>*, and Michael Davidson</span>. <span class="pub-year">2022</span>. <a href="https://drganghe.github.io/posts/2022-10-nature-cost-savings-of-global-solar-pv-value-chains/index.html" class="pub-title">Quantifying the Cost Savings of Global Solar Photovoltaic Supply Chains</a>. <em class="pub-journal">Nature</em> 612: 83-87. doi: <a href="https://doi.org/10.1038/s41586-022-05316-6" target="_blank" rel="noopener" class="pub-doi">10.1038/s41586-022-05316-6</a>. <img src="https://drganghe.github.io/files/images/highly-cited-paper-badge.png" title="ESI Highly Cited Paper" alt="Highly cited paper" width="20" style="vertical-align:middle;"> <img src="https://drganghe.github.io/files/images/hot-paper-badge.png" title="ESI Hot Paper" alt="Hot paper" width="20" style="vertical-align:middle;">
+<span class="pub-authors"><strong>Galář P</strong>*, Čandová G, <strong>Matějka F</strong>, Hassouna F, Laachachi A, Sajdl P, <strong>Kůsová K</strong></span>. <span class="pub-year">2026</span>. <a href="https://doi.org/10.1039/D5RA08090H" class="pub-title">Green and scalable surface functionalization of silicon quantum dots using water-soluble organic acids for sustainable hybrid materials</a>. <em class="pub-journal">RSC Advances</em> 16(3): 2923-2936. doi: <a href="https://doi.org/10.1039/D5RA08090H" target="_blank" rel="noopener" class="pub-doi">10.1039/D5RA08090H</a>.
 </p>
 <p class="pub-links">
-<a href="https://drganghe.github.io/files/papers/2022-nature-solar-supply-chains-preprint.pdf" class="pub-btn btn-preprint" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i> Preprint</a> <a href="https://rdcu.be/enuBz" class="pub-btn btn-shareit" target="_blank" rel="noopener"><i class="bi bi-share"></i> SharedIt</a> <a href="https://github.com/jhelvy/solar-learning-2021" class="pub-btn btn-github" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a> <a href="https://doi.org/10.5281/zenodo.6989075" class="pub-btn btn-data" target="_blank" rel="noopener"><i class="bi bi-database"></i> Data</a> <span class="__dimensions_badge_embed__" data-doi="10.1038/s41586-022-05316-6" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1038/s41586-022-05316-6" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+<span class="__dimensions_badge_embed__" data-doi="10.1039/D5RA08090H" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1039/D5RA08090H" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
 </p>
-<p class="pub-awards">
-<span class="pub-label"><i class="bi bi-trophy"></i> Award:</span> <a href="https://drganghe.github.io/posts/2022-12-iamc-2022-best-poster-award/index.html">IAMC2022 Best Poster Award</a>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="1" data-categories="MjAyNSUyQ3N5bnRoZXNpcyUyQ3N1cmZhY2UlMjBtb2RpZmljYXRpb24lMkNwaG90b2x1bWluZXNjZW5jZSUyQ3F1YW50dW0lMjBkb3RzJTJDc2lsaWNvbg==" data-listing-date-sort="1764802800000">
+<p><span class="listing-title d-none">Scalable and bright: unlocking functional silicon quantum dots with near-unity internal quantum yield through universal plasma-driven engineering</span> <span class="listing-author d-none"><strong>Matějka F</strong>*, <strong>Galář P</strong>, Khun J, Dopita M, Michalcová A, <strong>Popelář T</strong>, Benedikt J, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Dec 4, 2025</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyNQ=='); return false;"&gt;2025&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3ludGhlc2lz'); return false;"&gt;synthesis&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg=='); return false;"&gt;surface modification&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Matějka F</strong>*, <strong>Galář P</strong>, Khun J, Dopita M, Michalcová A, <strong>Popelář T</strong>, Benedikt J, <strong>Kůsová K</strong></span>. <span class="pub-year">2025</span>. <a href="https://doi.org/10.1039/d5nr03184b" class="pub-title">Scalable and bright: unlocking functional silicon quantum dots with near-unity internal quantum yield through universal plasma-driven engineering</a>. <em class="pub-journal">Nanoscale</em> 47(17): 27319-27336. doi: <a href="https://doi.org/10.1039/d5nr03184b" target="_blank" rel="noopener" class="pub-doi">10.1039/d5nr03184b</a>.
 </p>
-<p class="pub-coverage">
-<span class="pub-label">Coverage:</span> <a href="https://news.stonybrook.edu/environmental-stewardship/international-collaboration-is-key-to-addressing-global-climate-change/">SBU News</a> | <a href="https://mediarelations.gwu.edu/global-collaboration-saved-countries-67-billion-solar-panel-production-costs">GWU News</a> | <a href="https://today.ucsd.edu/story/open-trade-saves-countries-billions-in-solar-panel-production">UCSD News</a> | <a href="https://web.archive.org/web/20230603073317/https://www.natureasia.com/en/research/highlight/14262"><em>Nature</em> Research Highlights</a> | <a href="https://www.eenews.net/articles/how-bidens-made-in-america-solar-strategy-may-backfire/"><em>E&amp;E News</em></a> | <a href="https://foreignpolicy.com/2023/09/21/us-china-climate-cooperation-trade-ira-green-technology/"><em>Foreign Policy</em></a> | <a href="https://web.archive.org/web/20240106093827/https://themessenger.com/grid/the-us-is-reducing-its-reliance-on-china-for-green-technology-could-that-slow-progress-on-climate-change">GRID News</a> | <a href="https://pv-magazine-usa.com/2022/10/26/a-globalized-supply-chain-is-key-to-cutting-costs-in-solar-module-manufacturing/">PV Magazine</a> | <a href="https://dot.la/deglobalization-2658510850.html">dot.LA</a> | <a href="https://pvbuzz.com/new-study-quantifies-cost-savings-solar-industry-globalized-supply-chains/">pvbuzz</a> | <a href="https://www.innovateli.com/no-736-on-immigrants-solar-energy-supplies-and-other-american-strengths-with-lots-of-candy-to-share/">InnovateLongIsland</a> | <a href="https://mercomindia.com/imposing-import-tariffs-hamper-of-solar-energy-study/">Mercom India</a> | <a href="https://www.chinanews.com.cn/cj/2022/10-27/9881042.shtml">China News</a> | <a href="http://www.stdaily.com/index/kejixinwen/202210/e38ea5c3a3054d87a43996d39a2924ab.shtml">Science and Technology Daily</a>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1039/d5nr03184b" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1039/d5nr03184b" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
 </p>
-<p class="pub-presentations">
-<span class="pub-label">Invited presentation:</span> <a href="https://cese.pku.edu.cn/images/content/2024-03/20240325151929637875.png">Peking University</a> | <a href="https://mp.weixin.qq.com/s/c_Z0RHwzkjziq-QvdUzs-g">Tsinghua University</a> | <a href="https://www.belfercenter.org/event/energy-policy-seminar-michael-davidson-decoupling-china-clean-tech">Harvard University</a> (M.D.) | ITIF (J.H.) | <a href="https://mp.weixin.qq.com/s/teDhroPPbaA6z1pVU2JrwA">Climate Change Economics Forum</a>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="2" data-categories="MjAyNSUyQ3N5bnRoZXNpcyUyQ3N0cnVjdHVyZSUyQ2ZhY2V0aW5nJTJDcXVhbnR1bSUyMGRvdHMlMkNzaWxpY29u" data-listing-date-sort="1736118000000">
+<p><span class="listing-title d-none">Engineering the Thermal and Energy-Storage Properties in Quantum Dots Using Dominant Faceting: The Case Study of Silicon</span> <span class="listing-author d-none"><strong>Galář P</strong>, <strong>Kopenec, J.</strong>, Král R, <strong>Matějka F</strong>, Zemenová P, Dopita M, Hapala P, Konig D, Vrbka P, <strong>Kůsová K</strong>*</span> <span class="listing-date d-none">Jan 6, 2025</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyNQ=='); return false;"&gt;2025&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3ludGhlc2lz'); return false;"&gt;synthesis&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3RydWN0dXJl'); return false;"&gt;structure&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('ZmFjZXRpbmc='); return false;"&gt;faceting&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Galář P</strong>, <strong>Kopenec, J.</strong>, Král R, <strong>Matějka F</strong>, Zemenová P, Dopita M, Hapala P, Konig D, Vrbka P, <strong>Kůsová K</strong>*</span>. <span class="pub-year">2025</span>. <a href="https://doi.org/10.1021/acsnano.4c11376" class="pub-title">Engineering the Thermal and Energy-Storage Properties in Quantum Dots Using Dominant Faceting: The Case Study of Silicon</a>. <em class="pub-journal">ACS Nano</em> 19(2): 2196. doi: <a href="https://doi.org/10.1021/acsnano.4c11376" target="_blank" rel="noopener" class="pub-doi">10.1021/acsnano.4c11376</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1021/acsnano.4c11376" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/acsnano.4c11376" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="3" data-categories="MjAyNSUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNwaG90b2x1bWluZXNjZW5jZSUyMHF1YW50dW0lMjB5aWVsZCUyQ21ldGhvZG9sb2d5" data-listing-date-sort="1761951600000">
+<p><span class="listing-title d-none">The Determination and Evaluation of Photoluminescence Quantum Yield of Colloidal Samples Using the Histogram-Sampling Method</span> <span class="listing-author d-none"><strong>Kůsová K</strong>*, <strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Vašíček M</strong></span> <span class="listing-date d-none">Nov 1, 2025</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyNQ=='); return false;"&gt;2025&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2UlMjBxdWFudHVtJTIweWllbGQ='); return false;"&gt;photoluminescence quantum yield&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bWV0aG9kb2xvZ3k='); return false;"&gt;methodology&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Kůsová K</strong>*, <strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Vašíček M</strong></span>. <span class="pub-year">2025</span>. <a href="https://doi.org/10.1002/qute.202500228" class="pub-title">The Determination and Evaluation of Photoluminescence Quantum Yield of Colloidal Samples Using the Histogram-Sampling Method</a>. <em class="pub-journal">Adv. Quantum Technol.</em> 8(11): e00228. doi: <a href="https://doi.org/10.1002/qute.202500228" target="_blank" rel="noopener" class="pub-doi">10.1002/qute.202500228</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1002/qute.202500228" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1002/qute.202500228" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="4" data-categories="MjAyNCUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNsaWZldGltZXMlMkNzaWxpY29uJTJDcXVhbnR1bSUyMHlpZWxk" data-listing-date-sort="1715637600000">
+<p><span class="listing-title d-none">Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?</span> <span class="listing-author d-none"><strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Kopenec J</strong>, Morselli G; Ceroni P, <strong>Kůsová K</strong></span> <span class="listing-date d-none">May 14, 2024</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyNA=='); return false;"&gt;2024&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bGlmZXRpbWVz'); return false;"&gt;lifetimes&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMHlpZWxk'); return false;"&gt;quantum yield&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Popelář T</strong>, <strong>Matějka F</strong>, <strong>Kopenec J</strong>, Morselli G; Ceroni P, <strong>Kůsová K</strong></span>. <span class="pub-year">2024</span>. <a href="https://doi.org/10.1039/d3na01031g" class="pub-title">Why do Si quantum dots with stronger fast emission have lower external photoluminescence quantum yield?</a>. <em class="pub-journal">Nanoscale Adv.</em> 6(10): 2644. doi: <a href="https://doi.org/10.1039/d3na01031g" target="_blank" rel="noopener" class="pub-doi">10.1039/d3na01031g</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1039/d3na01031g" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1039/d3na01031g" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="5" data-categories="MjAyMyUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNsaWZldGltZXMlMkNzaWxpY29u" data-listing-date-sort="1696370400000">
+<p><span class="listing-title d-none">Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots</span> <span class="listing-author d-none"><strong>Popelář T</strong>, <strong>Galář P</strong>, <strong>Matějka F</strong>, Morselli G, Ceroni, P, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Oct 4, 2023</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyMw=='); return false;"&gt;2023&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('bGlmZXRpbWVz'); return false;"&gt;lifetimes&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c2lsaWNvbg=='); return false;"&gt;silicon&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Popelář T</strong>, <strong>Galář P</strong>, <strong>Matějka F</strong>, Morselli G, Ceroni, P, <strong>Kůsová K</strong></span>. <span class="pub-year">2023</span>. <a href="https://doi.org/10.1021/acs.jpcc.3c05423" class="pub-title">Universal Radiative Lifetimes in the Long-Lived Luminescence of Si Quantum Dots</a>. <em class="pub-journal">J. Phys. Chem. C</em> 127(41): 20426. doi: <a href="https://doi.org/10.1021/acs.jpcc.3c05423" target="_blank" rel="noopener" class="pub-doi">10.1021/acs.jpcc.3c05423</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1021/acs.jpcc.3c05423" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1021/acs.jpcc.3c05423" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
+</p>
+<hr class="pub-divider">
+</div>
+<div class="pub-item" data-index="6" data-categories="MjAyMyUyQ3F1YW50dW0lMjBkb3RzJTJDcGhvdG9sdW1pbmVzY2VuY2UlMkNwbGFzbWEtYWN0aXZhdGVkJTIwd2F0ZXIlMkNzdXJmYWNlJTIwbW9kaWZpY2F0aW9u" data-listing-date-sort="1680300000000">
+<p><span class="listing-title d-none">Mechanisms leading to plasma activated water high in nitrogen oxides</span> <span class="listing-author d-none"><strong>Matějka F</strong>, <strong>Galář P</strong>, Khun J, Scholtz V, <strong>Kůsová K</strong></span> <span class="listing-date d-none">Apr 1, 2023</span></p>
+<div class="listing-categories d-none">
+<pre><code>&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('MjAyMw=='); return false;"&gt;2023&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cXVhbnR1bSUyMGRvdHM='); return false;"&gt;quantum dots&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGhvdG9sdW1pbmVzY2VuY2U='); return false;"&gt;photoluminescence&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('cGxhc21hLWFjdGl2YXRlZCUyMHdhdGVy'); return false;"&gt;plasma-activated water&lt;/span&gt;
+
+&lt;span class="listing-category"
+      onclick="window.quartoListingCategory('c3VyZmFjZSUyMG1vZGlmaWNhdGlvbg=='); return false;"&gt;surface modification&lt;/span&gt;</code></pre>
+</div>
+<p class="pub-citation">
+<span class="pub-authors"><strong>Matějka F</strong>, <strong>Galář P</strong>, Khun J, Scholtz V, <strong>Kůsová K</strong></span>. <span class="pub-year">2023</span>. <a href="https://doi.org/10.1088/1402-4896/acc48e" class="pub-title">Mechanisms leading to plasma activated water high in nitrogen oxides</a>. <em class="pub-journal">Physica Scr.</em> 98(4): 45619. doi: <a href="https://doi.org/10.1088/1402-4896/acc48e" target="_blank" rel="noopener" class="pub-doi">10.1088/1402-4896/acc48e</a>.
+</p>
+<p class="pub-links">
+<span class="__dimensions_badge_embed__" data-doi="10.1088/1402-4896/acc48e" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1088/1402-4896/acc48e" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
 </p>
 <hr class="pub-divider">
 </div>
@@ -374,122 +500,19 @@ https://badge.dimensions.ai/
 <div class="listing-no-matching d-none">No matching items</div>
 <div class="hidden quarto-markdown-envelope-contents" data-render-id="cGlwZWxpbmUtbGlzdGluZy1wZWVyLXJldmlld2Vk">
 <div class="pub-listing list">
-<div class="pub-item" data-index="0" data-categories="MjAyMCUyQ3NlbGVjdGVkJTJDcGVlci1yZXZpZXdlZCUyQ2hpZ2hseS1jaXRlZCUyQ25hdHVyZS1zZXJpZXMlMkNwb3dlci1zeXN0ZW0lMkNzd2l0Y2gtY2hpbmElMkNzb2xhciUyQ3dpbmQlMkNzdG9yYWdl" data-listing-date-sort="1589493600000">
-<p><span class="listing-title d-none">Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China's Power System</span> <span class="listing-author d-none"><strong>He, Gang</strong>*, Jiang Lin*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke*</span> <span class="listing-date d-none">May 15, 2020</span></p>
-<div class="listing-categories d-none">
-<pre><code>&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('MjAyMA=='); return false;"&gt;2020&lt;/span&gt;
 
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c2VsZWN0ZWQ='); return false;"&gt;selected&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;"&gt;peer-reviewed&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('aGlnaGx5LWNpdGVk'); return false;"&gt;highly-cited&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('bmF0dXJlLXNlcmllcw=='); return false;"&gt;nature-series&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('cG93ZXItc3lzdGVt'); return false;"&gt;power-system&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c3dpdGNoLWNoaW5h'); return false;"&gt;switch-china&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c29sYXI='); return false;"&gt;solar&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('d2luZA=='); return false;"&gt;wind&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c3RvcmFnZQ=='); return false;"&gt;storage&lt;/span&gt;</code></pre>
-</div>
-<p class="pub-citation">
-<span class="pub-authors"><strong>He, Gang</strong>*, Jiang Lin*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke*</span>. <span class="pub-year">2020</span>. <a href="https://drganghe.github.io/posts/2020-05-ncomms-rapid-re-cost/index.html" class="pub-title">Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China's Power System</a>. <em class="pub-journal">Nature Communications</em> 11(1): 2486. doi: <a href="https://doi.org/10.1038/s41467-020-16184-x" target="_blank" rel="noopener" class="pub-doi">10.1038/s41467-020-16184-x</a>. <img src="https://drganghe.github.io/files/images/highly-cited-paper-badge.png" title="ESI Highly Cited Paper" alt="Highly cited paper" width="20" style="vertical-align:middle;">
-</p>
-<p class="pub-links">
-<a href="https://www.nature.com/articles/s41467-020-16184-x.pdf" class="pub-btn btn-pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> PDF</a> <a href="https://github.com/switch-model/switch-china-open-model" class="pub-btn btn-github" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a> <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-16184-x/MediaObjects/41467_2020_16184_MOESM1_ESM.pdf" class="pub-btn btn-supplemental" target="_blank" rel="noopener"><i class="bi bi-paperclip"></i> Supplemental</a> <span class="__dimensions_badge_embed__" data-doi="10.1038/s41467-020-16184-x" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1038/s41467-020-16184-x" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
-</p>
-<p class="pub-coverage">
-<span class="pub-label">Coverage:</span> <a href="https://news.stonybrook.edu/newsroom/study-shows-decrease-in-renewable-energy-costs-may-serve-as-an-accelerator-for-clean-energy-expansion/">SBU News</a> | <a href="https://eta.lbl.gov/news/falling-prices-could-accelerate-china">LBL News</a> | <a href="https://www.carbonbrief.org/guest-post-chinas-power-sector-could-be-10-per-cent-cheaper-in-2030-with-more-renewables"><em>Carbon Brief</em> Headline</a> | <a href="https://insideclimatenews.org/news/04062020/inside-clean-energy-arkansas-rooftop-solar/"><em>InsideClimateNews</em></a> | <a href="https://subscriber.politicopro.com/article/eenews/1063354565"><em>E&amp;E News</em>/<em>ClimateWire</em></a> | <a href="https://www.forbes.com/sites/energyinnovation/2020/08/10/plummeting-renewable-energy-battery-prices-mean-china-could-hit-62-clean-power-and-cut-costs-11-by-2030/?sh=29fa3f2f1519"><em>Forbes</em></a> | <a href="https://www.nature.com/articles/d41586-020-02927-9"><em>Nature</em> News</a>
-</p>
-<p class="pub-presentations">
-<span class="pub-label">Invited presentation:</span> <a href="https://aperc.or.jp/presentations/event_detail.php?article_info__id=388">Asia Pacific Energy Research Centre (APERC) Annual Conference 2020</a> | <a href="https://ceep.bit.edu.cn/xzhd/xshdyg/8c8df4e81437434fb80b7ebb8d973b4c.htm">Beijing Institute of Technology</a> | Dartmouth College | <a href="https://growthlab.hks.harvard.edu/event/research-seminar-achieving-power-sector-carbon-neutrality-in-a-low-cost-renewable-era/">Harvard Kennedy School Growth Lab</a>
-</p>
-<hr class="pub-divider">
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
+</div>
 
 </div>
-</div>
-</section>
 <section id="peer-reviewed-journal-papers" class="level2">
 <h2 class="anchored" data-anchor-id="peer-reviewed-journal-papers">Peer-reviewed Journal Papers</h2>
 <div id="listing-peer-reviewed" class="quarto-listing quarto-listing-container-custom">
 <div class="pub-listing list">
-<div class="pub-item" data-index="0" data-categories="MjAyMCUyQ3NlbGVjdGVkJTJDcGVlci1yZXZpZXdlZCUyQ2hpZ2hseS1jaXRlZCUyQ25hdHVyZS1zZXJpZXMlMkNwb3dlci1zeXN0ZW0lMkNzd2l0Y2gtY2hpbmElMkNzb2xhciUyQ3dpbmQlMkNzdG9yYWdl" data-listing-date-sort="1589493600000">
-<p><span class="listing-title d-none">Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China's Power System</span> <span class="listing-author d-none"><strong>He, Gang</strong>*, Jiang Lin*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke*</span> <span class="listing-date d-none">May 15, 2020</span></p>
-<div class="listing-categories d-none">
-<pre><code>&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('MjAyMA=='); return false;"&gt;2020&lt;/span&gt;
 
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c2VsZWN0ZWQ='); return false;"&gt;selected&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;"&gt;peer-reviewed&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('aGlnaGx5LWNpdGVk'); return false;"&gt;highly-cited&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('bmF0dXJlLXNlcmllcw=='); return false;"&gt;nature-series&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('cG93ZXItc3lzdGVt'); return false;"&gt;power-system&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c3dpdGNoLWNoaW5h'); return false;"&gt;switch-china&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c29sYXI='); return false;"&gt;solar&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('d2luZA=='); return false;"&gt;wind&lt;/span&gt;
-
-&lt;span class="listing-category"
-      onclick="window.quartoListingCategory('c3RvcmFnZQ=='); return false;"&gt;storage&lt;/span&gt;</code></pre>
-</div>
-<p class="pub-citation">
-<span class="pub-authors"><strong>He, Gang</strong>*, Jiang Lin*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke*</span>. <span class="pub-year">2020</span>. <a href="https://drganghe.github.io/posts/2020-05-ncomms-rapid-re-cost/index.html" class="pub-title">Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China's Power System</a>. <em class="pub-journal">Nature Communications</em> 11(1): 2486. doi: <a href="https://doi.org/10.1038/s41467-020-16184-x" target="_blank" rel="noopener" class="pub-doi">10.1038/s41467-020-16184-x</a>. <img src="https://drganghe.github.io/files/images/highly-cited-paper-badge.png" title="ESI Highly Cited Paper" alt="Highly cited paper" width="20" style="vertical-align:middle;">
-</p>
-<p class="pub-links">
-<a href="https://www.nature.com/articles/s41467-020-16184-x.pdf" class="pub-btn btn-pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> PDF</a> <a href="https://github.com/switch-model/switch-china-open-model" class="pub-btn btn-github" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a> <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-16184-x/MediaObjects/41467_2020_16184_MOESM1_ESM.pdf" class="pub-btn btn-supplemental" target="_blank" rel="noopener"><i class="bi bi-paperclip"></i> Supplemental</a> <span class="__dimensions_badge_embed__" data-doi="10.1038/s41467-020-16184-x" data-style="large_rectangle" data-hide-zero-citations="true" style="display:inline-flex;vertical-align:middle;"></span> <span class="altmetric-embed" data-doi="10.1038/s41467-020-16184-x" data-badge-type="1" data-badge-popover="right" data-hide-no-mentions="true" style="display:inline-flex;vertical-align:middle;"></span>
-</p>
-<p class="pub-coverage">
-<span class="pub-label">Coverage:</span> <a href="https://news.stonybrook.edu/newsroom/study-shows-decrease-in-renewable-energy-costs-may-serve-as-an-accelerator-for-clean-energy-expansion/">SBU News</a> | <a href="https://eta.lbl.gov/news/falling-prices-could-accelerate-china">LBL News</a> | <a href="https://www.carbonbrief.org/guest-post-chinas-power-sector-could-be-10-per-cent-cheaper-in-2030-with-more-renewables"><em>Carbon Brief</em> Headline</a> | <a href="https://insideclimatenews.org/news/04062020/inside-clean-energy-arkansas-rooftop-solar/"><em>InsideClimateNews</em></a> | <a href="https://subscriber.politicopro.com/article/eenews/1063354565"><em>E&amp;E News</em>/<em>ClimateWire</em></a> | <a href="https://www.forbes.com/sites/energyinnovation/2020/08/10/plummeting-renewable-energy-battery-prices-mean-china-could-hit-62-clean-power-and-cut-costs-11-by-2030/?sh=29fa3f2f1519"><em>Forbes</em></a> | <a href="https://www.nature.com/articles/d41586-020-02927-9"><em>Nature</em> News</a>
-</p>
-<p class="pub-presentations">
-<span class="pub-label">Invited presentation:</span> <a href="https://aperc.or.jp/presentations/event_detail.php?article_info__id=388">Asia Pacific Energy Research Centre (APERC) Annual Conference 2020</a> | <a href="https://ceep.bit.edu.cn/xzhd/xshdyg/8c8df4e81437434fb80b7ebb8d973b4c.htm">Beijing Institute of Technology</a> | Dartmouth College | <a href="https://growthlab.hks.harvard.edu/event/research-seminar-achieving-power-sector-carbon-neutrality-in-a-low-cost-renewable-era/">Harvard Kennedy School Growth Lab</a>
-</p>
-<hr class="pub-divider">
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-<div id="quarto-meta-markdown" class="hidden">
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGF0aXRsZQ==">Publications – Si Group</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLXR3aXR0ZXJjYXJkdGl0bGU=">Publications – Si Group</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nY2FyZHRpdGxl">Publications – Si Group</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGFzaXRlbmFtZQ==">Si Group</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nc2l0ZW5hbWU=">Si Group</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLXR3aXR0ZXJjYXJkZGVzYw==">Quarto Academic Website Template adapted by Dr.&nbsp;Gang He</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nY2FyZGRkZXNj">Quarto Academic Website Template adapted by Dr.&nbsp;Gang He</span></p>
-<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGFzaXRlZGVzYw==">Quarto Academic Website Template adapted by Dr.&nbsp;Gang He</span></p>
-</div>
 </div>
 <!-- 
 AddToAny check more: https://www.addtoany.com/buttons/for/website 
@@ -503,6 +526,10 @@ https://quarto.org/docs/authoring/includes.html
 
 
 </section></main></div>
+
+
+
+
 
 
 

@@ -1,2 +1,14 @@
 /*-- scss:defaults --*/
 $body-bg: #f1f1f1;
+$link-color:#4478A6;   /*#9b4e01;*/
+$hover-color: darken($link-color, 20%);
+$visited-color: lighten($link-color, 20%);
+
+a {
+  color: $link-color;
+  text-decoration: none;
+
+  &:visited { color: $visited-color; }
+  &:hover   { color: $hover-color; }
+  &:active  { color: #bf8822; }
+}
