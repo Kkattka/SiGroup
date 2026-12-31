@@ -1,0 +1,10 @@
+#    - path: https://drganghe.github.io/quarto-academic-website-template
+      image: "/files/profiles/profile1.JPG"
+      title: "Jakub Janda"
+      lastname: "Janda"
+#      author: 
+      subtitle: "Undergraduate Student"
+#      date: "2024-03-12"
+      categories: [Undergraduate Student] 
+      started: "2025"
+#      ended: "2025"

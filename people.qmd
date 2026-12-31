@@ -7,7 +7,7 @@ date-format: "YYYY-MM"
 listing:  #an example of listing external links
 #  template: item-default-external.ejs
 - id: lab-member
-  sort: "lastname asc"
+  #sort: "lastname asc"
   type: grid
   fields: [image, title, subtitle]
   grid-item-align: center
@@ -17,10 +17,25 @@ listing:  #an example of listing external links
 #  sort-ui: true
 #  filter-ui: true
   contents: 
-    - /people/pi.yml  # Use individual files here as you may use each person at different occasions such as events, news.
-    - /people/phd-student.yml
-    - /people/masters-student.yml
-    - /people/undergraduate-student.yml
+    - /people/KK.yml  # Use individual files here as you may use each person at different occasions such as events, news.
+    - /people/PG.yml  
+
+- id: lab-student
+ # sort: "lastname asc"
+  type: grid
+  fields: [image, title, subtitle]
+  grid-item-align: center
+  grid-columns: 4
+  image-height: 200px
+  categories: true
+#  sort-ui: true
+#  filter-ui: true
+  contents: 
+    - /people/FM.yml
+    - /people/MV.yml
+    - /people/LK.yml
+    - /people/FrM.yml
+    - /people/JJ.yml
 
 - id: lab-alumni
   sort: 
@@ -40,9 +55,7 @@ listing:  #an example of listing external links
 #  sort-ui: true
 #  filter-ui: true
   contents: 
-    - /people/phd-alumni.yml
-    - /people/masters-alumni.yml
-    - /people/undergraduate-alumni.yml
+    - /people/TP.yml
 
  
 
@@ -56,9 +69,14 @@ format:
 ---
 
 
-## Team
+## Researchers
 
 :::{#lab-member}
+:::
+
+## Students
+
+:::{#lab-student}
 :::
 
 

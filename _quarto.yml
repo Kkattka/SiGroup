@@ -25,8 +25,11 @@ website:
       #  href: files/nsf-biosketch.pdf
       #- text: Home
       #  href: index.qmd
-      - text: Team
-        href: people.qmd
+      - text: People
+        menu: 
+        - text: Team
+          href: people.qmd
+        - text: Collaborations
       - text: Research
         menu:
           - text: Topics
@@ -43,7 +46,6 @@ website:
             href: projects.qmd  
       - text: News
         href: posts.qmd#category=news
-      - text: Collaborations
       - text: Join us  
         href: joinus.qmd
         #menu:

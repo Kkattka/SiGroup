@@ -1,0 +1,10 @@
+#    - path: https://drganghe.github.io/quarto-academic-website-template
+      image: "/files/profiles/profile1.JPG"
+      title: "Filip Matějka"
+      lastname: "Matějka"
+#      author: 
+      subtitle: "PhD Student"
+#      date: "2024-03-12"
+      categories: [PhD Student] 
+      started: "2019"
+#      ended: "2025"

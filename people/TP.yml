@@ -1,0 +1,10 @@
+#    - path: https://drganghe.github.io/quarto-academic-website-template
+      image: "/files/profiles/profile4.JPG"
+      title: "Tomáš Popelář"
+      lastname: "Popelář"
+#      author: 
+      subtitle: "Alumni"
+#      date: "2024-03-12"
+      categories: [Alumni] 
+      started: "2024-01"
+      ended: "2025-01"

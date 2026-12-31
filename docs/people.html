@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9842df64d81d481ffaf474d8d75720a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-816bd0e3452b7fc3dfc34d7e86fb2746.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -91,11 +91,33 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-image','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-image","listing-title","listing-lastname","listing-subtitle","listing-categories","listing-started","listing-ended"],
+      searchColumns: ["listing-image","listing-title","listing-lastname","listing-subtitle","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-lab-member'] = new List('listing-lab-member', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-lab-student .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-image","listing-title","listing-lastname","listing-subtitle","listing-categories","listing-started"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-lab-student'] = new List('listing-lab-student', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -187,13 +209,13 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="People – Si Group">
 <meta property="og:description" content="Who we are">
-<meta property="og:image" content="https://drganghe.github.io/quarto-academic-website-template/files/profiles/profile1.JPG">
+<meta property="og:image" content="https://drganghe.github.io/quarto-academic-website-template/files/profiles/profile7.JPG">
 <meta property="og:site_name" content="Si Group">
 <meta property="og:image:height" content="1652">
 <meta property="og:image:width" content="1240">
 <meta name="twitter:title" content="People – Si Group">
 <meta name="twitter:description" content="Who we are">
-<meta name="twitter:image" content="https://drganghe.github.io/quarto-academic-website-template/files/profiles/profile1.JPG">
+<meta name="twitter:image" content="https://drganghe.github.io/quarto-academic-website-template/files/profiles/profile7.JPG">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -213,10 +235,18 @@ window.Quarto = {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link active" href="./people.html" aria-current="page"> 
-<span class="menu-text">Team</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-people" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">People</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-people">    
+        <li>
+    <a class="dropdown-item" href="./people.html">
+ <span class="dropdown-text">Team</span></a>
   </li>  
+        <li class="dropdown-header">Collaborations</li>
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Research</span>
@@ -245,11 +275,6 @@ window.Quarto = {
 <span class="menu-text">News</span></a>
   </li>  
   <li class="nav-item">
-    <span class="nav-link">
-<span class="menu-text">Collaborations</span>
-    </span>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./joinus.html"> 
 <span class="menu-text">Join us</span></a>
   </li>  
@@ -271,7 +296,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(7)</span></div><div class="category" data-category="RGlyZWN0b3I=">Director <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWFzdGVycyUyMFN0dWRlbnQ=">Masters Student <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UGhEJTIwU3R1ZGVudA==">PhD Student <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">Undergraduate Student <span class="quarto-category-count">(2)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="QWx1bW5p">Alumni <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGlyZWN0b3I=">Director <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWFzdGVycyUyMFN0dWRlbnQ=">Masters Student <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UGhEJTIwU3R1ZGVudA==">PhD Student <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">Undergraduate Student <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
@@ -295,19 +320,59 @@ window.Quarto = {
 </header>
 
 
-<section id="team" class="level2">
-<h2 class="anchored" data-anchor-id="team">Team</h2>
+<section id="researchers" class="level2">
+<h2 class="anchored" data-anchor-id="researchers">Researchers</h2>
 <div id="listing-lab-member" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-4">
+<div class="g-col-1" data-index="0" data-categories="RGlyZWN0b3I=">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-center">
+<p class="card-img-top">
+<img loading="lazy" src="./files/profiles/profile7.JPG" class="thumbnail-image card-img" style="height: 200px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Kateřina Kůsová
+</h5>
+<div class="card-subtitle listing-subtitle">
+Head of Group
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="RGlyZWN0b3I=">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-center">
+<p class="card-img-top">
+<img loading="lazy" src="./files/profiles/profile7.JPG" class="thumbnail-image card-img" style="height: 200px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Pavel Galář
+</h5>
+<div class="card-subtitle listing-subtitle">
+PI
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="students" class="level2">
+<h2 class="anchored" data-anchor-id="students">Students</h2>
+<div id="listing-lab-student" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-4">
 <div class="g-col-1" data-index="0" data-categories="UGhEJTIwU3R1ZGVudA==">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link no-external-icon">
+<a href="" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-center">
 <p class="card-img-top">
 <img loading="lazy" src="./files/profiles/profile1.JPG" class="thumbnail-image card-img" style="height: 200px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Student A
+Filip Matějka
 </h5>
 <div class="card-subtitle listing-subtitle">
 PhD Student
@@ -316,14 +381,14 @@ PhD Student
 </div></a>
 </div>
 <div class="g-col-1" data-index="1" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link no-external-icon">
+<a href="" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-center">
 <p class="card-img-top">
-<img loading="lazy" src="./files/profiles/profile3.JPG" class="thumbnail-image card-img" style="height: 200px;">
+<img loading="lazy" src="./files/profiles/profile1.JPG" class="thumbnail-image card-img" style="height: 200px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Student B
+Michal Vašíček
 </h5>
 <div class="card-subtitle listing-subtitle">
 Masters Student
@@ -331,15 +396,31 @@ Masters Student
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link no-external-icon">
+<div class="g-col-1" data-index="2" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
+<a href="" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-center">
 <p class="card-img-top">
-<img loading="lazy" src="./files/profiles/profile5.JPG" class="thumbnail-image card-img" style="height: 200px;">
+<img loading="lazy" src="./files/profiles/profile1.JPG" class="thumbnail-image card-img" style="height: 200px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Student C
+Lucie Kasýková
+</h5>
+<div class="card-subtitle listing-subtitle">
+Masters Student
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-center">
+<p class="card-img-top">
+<img loading="lazy" src="./files/profiles/profile1.JPG" class="thumbnail-image card-img" style="height: 200px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+František Marek
 </h5>
 <div class="card-subtitle listing-subtitle">
 Undergraduate Student
@@ -347,18 +428,18 @@ Undergraduate Student
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="RGlyZWN0b3I=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link no-external-icon">
+<div class="g-col-1" data-index="4" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">
+<a href="" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-center">
 <p class="card-img-top">
-<img loading="lazy" src="./files/profiles/profile7.JPG" class="thumbnail-image card-img" style="height: 200px;">
+<img loading="lazy" src="./files/profiles/profile1.JPG" class="thumbnail-image card-img" style="height: 200px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-PI Name
+Jakub Janda
 </h5>
 <div class="card-subtitle listing-subtitle">
-PI
+Undergraduate Student
 </div>
 </div>
 </div></a>
@@ -425,59 +506,21 @@ PI
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="UGhEJTIwU3R1ZGVudA==" data-listing-title-sort="Alumni A">
-<td>
-<span class="listing-image"><img loading="lazy" src="./files/profiles/profile2.JPG" style="height: 25px;"></span>
-</td>
-<td>
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="title listing-title">Alumni A</a>
-</td>
-<td>
-<span class="listing-subtitle">PhD Alumni</span>
-</td>
-<td>
-<span class="listing-started">2022-01</span>
-</td>
-<td>
-<span class="listing-ended">2026-01</span>
-</td>
-
-</tr>
-
-<tr data-index="1" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=" data-listing-title-sort="Alumni B">
+<tr data-index="0" data-categories="QWx1bW5p" data-listing-title-sort="Tomáš Popelář">
 <td>
 <span class="listing-image"><img loading="lazy" src="./files/profiles/profile4.JPG" style="height: 25px;"></span>
 </td>
 <td>
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="title listing-title">Alumni B</a>
+<span class="listing-title">Tomáš Popelář</span>
 </td>
 <td>
-<span class="listing-subtitle">Masters Alumni</span>
+<span class="listing-subtitle">Alumni</span>
 </td>
 <td>
 <span class="listing-started">2024-01</span>
 </td>
 <td>
 <span class="listing-ended">2025-01</span>
-</td>
-
-</tr>
-
-<tr data-index="2" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=" data-listing-title-sort="Alumni C">
-<td>
-<span class="listing-image"><img loading="lazy" src="./files/profiles/profile6.JPG" style="height: 25px;"></span>
-</td>
-<td>
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="title listing-title">Alumni C</a>
-</td>
-<td>
-<span class="listing-subtitle">Undergraduate Alumni</span>
-</td>
-<td>
-<span class="listing-started">2023-01</span>
-</td>
-<td>
-<span class="listing-ended">2024-01</span>
 </td>
 
 </tr>

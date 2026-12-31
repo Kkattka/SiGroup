@@ -1,7 +1,7 @@
-    - path: https://drganghe.github.io/quarto-academic-website-template
+       #   - path: https://drganghe.github.io/quarto-academic-website-template
       image: "/files/profiles/profile7.JPG"
-      title: "PI Name"
-      lastname: "Website"
+      title: "Pavel Galář"
+      lastname: "Galář"
 #      author: 
       subtitle: "PI"
 #      date: "2024-03-12"
