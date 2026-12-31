@@ -15,5 +15,5 @@ Currently, we use two approaches to tune surface chemistry of our quantum dots:
 2) **In-flight surface modification in plasma** is a much newer approach, on which we are working right now. The surface of silicon quantum dots can be <em>modified immediately after the synthesis in the same reactor</em>, which significantly simplifies sample handling as silicon quantum dots are very sensitive to ambient air exposure. However, reaching sufficient surface coverage to impart stability is problematic due to the short duration of the flight of the forming quantum dots through the reactor tube.
 3) **Plasma-activated liquids** are a much less established approach we are trying to pioneer. In general, the reactions in plasma-activated liquids produce <em>less defined, mixed surface chemistries</em> than the well-controlled hydrosilylation, but they can be more suitable for polar reactants and offer significantly shorter reaction times. Currently, we can produce silicon quantum dots terminated with mixed oxide/octoxy or oxide/etoxy surface groups.   
 
-[Close](topics.qmd){.btn .btn-primary}
+[Close](/topics.qmd){.btn .btn-primary}
 :::

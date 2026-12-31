@@ -1,42 +1,23 @@
 ---
-title: "Topics"
+title: ""
 #subtitle: "I teach."
 title-block-banner: false
-format: dashboard
+# format: dashboard
+listing:  #an example of listing external links
+- id: topic
+  type: grid
+  fields: [image, title, subtitle]
+  grid-item-align: center
+  grid-columns: 2
+  image-height: 200px
+  categories: false
+  sort: value
+#  sort-ui: true
+#  filter-ui: true
+  contents: 
+    - /topics/topics.yml
 ---
+## Topics
 
-
-## Row
-
-::: {.card title="Synthesis of silicon quantum dots"}
-![](files/images/placeholder4.JPG)
-
-We synthesize silicon quantum dots in **non-thermal plasma** (see [more](synthesis.qmd)). 
-:::
-
-::: {.card title="Tuning the surface chemistry"}
-![](files/images/placeholder4.JPG)
-
-We tune surface chemistry of silicon quantum dots via **hydrosilylation, in-flight reaction in plasma** or by using **plasma-activated liquids** (see [more](chemistry.qmd)).
-
-:::
-
-::: {.card title="**Optical properties**"}
-![](files/images/placeholder4.JPG)
-Short summary of topic C.
-:::
-
-## Row
-
-::: {.card title="**Structural properties**"}
-![](files/images/placeholder4.JPG)
-Short summary of topic C.
-:::
-
-::: {.card title="**Prospective applications**"}
-![](files/images/placeholder4.JPG)
-Short summary of topic C.
-:::
-
-::: {.card title=""}
+:::{#topic}
 :::

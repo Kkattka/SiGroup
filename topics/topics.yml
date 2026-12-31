@@ -1,0 +1,29 @@
+    - path: synthesis.qmd
+      image: "/files/images/placeholder1.JPG"
+      title: "Synthesis"
+      subtitle: "We synthesize silicon quantum dots in <em>non-thermal plasma</em>." 
+      value: 1
+
+    - path: chemistry.qmd
+      image: "/files/images/placeholder2.JPG"
+      title: "Tuning the surface chemistry"
+      subtitle: "We tune <em>surface chemistry</em> of silicon quantum dots via <em>hydrosilylation, in-flight reaction in plasma</em> or using <em>plasma-activated liquids</em>."
+      value: 2
+
+    - path: optics.qmd
+      image: "/files/images/placeholder3.JPG"
+      title: "Optical properties"
+      subtitle: "We study various aspect of <em>light emission</em> of silicon quantum dots, mostly through photoluminescence decay and quantum yield."
+      value: 3
+
+    - path: structure.qmd
+      image: "/files/images/placeholder4.JPG"
+      title: "Structural properties"
+      subtitle: "Is there a better way to characterize the structure of quantum dots?"
+      value: 4
+
+    - path: applications.qmd
+      image: "/files/images/placeholder1.JPG"
+      title: "Applications"
+      subtitle: ""
+      value: 5

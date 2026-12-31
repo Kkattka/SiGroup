@@ -1,0 +1,14 @@
+---
+title: "Topics"
+#subtitle: "I teach."
+title-block-banner: false
+format: dashboard
+---
+## Row
+
+::: {.card title="Structural properties of silicon quantum dots"}
+
+Quantum dots are a distinct physical entity with its own properties, but they are often described and thought of as either "large" molecules (using terminology such as HOMO-LUMO and a singlet/triplet state) or as "small" crystals (with terminology such as amorphous/crystalline or direct/indirect bandgap). All these principles are <em>borrowed from other fields and this is why their applicability in quantum dots might be limited</em>.  We are trying to find better ways to describe the structural properties of quantum dots, as we have recently done in our study focused on the specifics of surface faceting. This research topic requires a combination of structural characterization and theoretical modelling. Currently, we rely on collaboration in many of these activities and welcome any potential collaboration. 
+
+[Close](/topics.qmd){.btn .btn-primary}
+:::

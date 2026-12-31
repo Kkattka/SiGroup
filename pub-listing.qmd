@@ -37,4 +37,4 @@ filters: [remove-stray-divfence.lua]  # This filter is used to remove stray ":::
 :::
 
 
-{{< include /files/includes/_socialshare.qmd >}}
+<!-- {{< include /files/includes/_socialshare.qmd >}} -->

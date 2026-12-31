@@ -14,5 +14,5 @@ To synthesize silicon quantum dots, we built and operate <em>a low-pressure glas
 
 Tabulka s parametery, obrazek, odkaz na laborku, pripadne tabulka s parametry muze byt v laborce ????
 
-[Close](topics.qmd){.btn .btn-primary}
+[Close](/topics.qmd){.btn .btn-primary}
 :::

@@ -30,8 +30,10 @@
   {
     "listing": "/topics.html",
     "items": [
-      "/files/topics/surface.html",
-      "/files/topics/synthesis.html"
+      "/topics/synthesis.html",
+      "/topics/chemistry.html",
+      "/topics/optics.html",
+      "/topics/structure.html"
     ]
   }
 ]
