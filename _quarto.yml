@@ -36,14 +36,14 @@ website:
             href: topics.qmd
           - text: Publications  # Automatically generated from publications.xlsx
             href: pub-listing.qmd
+          - text: Grants
+            href: projects.qmd    
           #- text: Publications  # Manually curated list of publications
           #  href: publications.qmd            
           #- text: Selected Papers
           #  href: posts.qmd#category=paper
           - text: Labs
             href: labs.qmd
-          - text: Grants
-            href: projects.qmd  
       - text: News
         href: posts.qmd#category=news
       - text: Join us  
@@ -101,13 +101,13 @@ website:
   twitter-card: false 
 #  card-style: summary      
   
-  site-url: "https://drganghe.github.io/quarto-academic-website-template"
+ # site-url: "https://drganghe.github.io/quarto-academic-website-template"
   
   google-analytics:
     tracking-id: ""  # Please delete or replace with your own tracking ID
     anonymize-ip: true 
 
-bibliography: references.bib  # Add references.bib to the root folder to enable the bibliography function
+# bibliography: references.bib  # Add references.bib to the root folder to enable the bibliography function
 
 format:
   html:

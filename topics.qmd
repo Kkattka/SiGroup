@@ -2,6 +2,8 @@
 title: ""
 #subtitle: "I teach."
 title-block-banner: false
+page-navigation: false
+toc: false
 # format: dashboard
 listing:  #an example of listing external links
 - id: topic

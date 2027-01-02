@@ -1,13 +1,44 @@
 
-    - path: https://www.nsf.gov/ 
-      image: https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png
-      title: "Exploring "
-      author: Academic Website
-      subtitle: "Funder"
-      description: "The goal of this project is to investigate ."
-      started: "2024"
-      ended: "2025"
-      funding: "$0"
+    - path: https://backup.isvavai.cz/cep?s=vyhledavani-resitelu&ss=detail&n=0&h=GPP204%2F12%2FP235
+  #    image: https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png
+      title: "Macroscopic and microscopic proprties of silicon nanoparticles"
+      subtitle: "GAČR"
+      description: "We demonstrated the possibility of direct-bandgap-like emission in silicon nanocrystals."
+      started: "2012"
+      ended: "2015"
+      funding: "1.680 mil. Kč"
+#      date: "2022-10-26"
+      categories: [silicon GAČR] 
+
+    - path: https://backup.isvavai.cz/cep?s=vyhledavani-resitelu&ss=detail&n=0&h=GPP204%2F12%2FP235
+  #    image: https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png
+      title: "From single silicon nanocrystals to optically and electrically efficient multilayers"
+      subtitle: "GAČR"
+      description: ""
+      started: "2018"
+      ended: "2021"
+      funding: "5.94 mil. Kč"
 #      date: "2022-10-26"
 #      categories: [] 
 
+    - path: https://backup.isvavai.cz/cep?s=vyhledavani-resitelu&ss=detail&n=0&h=GPP204%2F12%2FP235
+  #    image: https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png
+      title: "Phonon recycling in semiconductor quantum dots"
+      subtitle: "GAČR"
+      description: ""
+      started: "2023"
+      ended: "2025"
+      funding: ""
+#      date: "2022-10-26"
+#      categories: []   
+
+    - path: https://backup.isvavai.cz/cep?s=vyhledavani-resitelu&ss=detail&n=0&h=GPP204%2F12%2FP235
+  #    image: https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png
+      title: "Silicon nanoparticles as a probe to the structural variability of ensembles"
+      subtitle: "GAČR"
+      description: "We want to investigate the influence of microscopic structural variabilities on macroscopic phenomena."
+      started: "2025"
+      ended: "2028"
+      funding: "8.130 mil. Kč"
+#      date: "2022-10-26"
+#      categories: []   

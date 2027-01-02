@@ -1,0 +1,12 @@
+---
+title: "Topics"
+#subtitle: "I teach."
+title-block-banner: false
+format: dashboard
+---
+::: {.card .card-close-wrap title="Applications"}
+[Close](/topics.qmd){.btn .btn-primary .btn-close-custom}
+
+
+
+:::

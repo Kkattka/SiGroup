@@ -1,0 +1,19 @@
+---
+title: "Our website went live"
+description: "First basic version"
+author: "News"
+date: "01 Jan 2027"
+categories: [news]
+image: "/files/images/placeholder3.JPG"
+#css: /custom.css
+#draft: true
+---
+
+
+## Summary
+
+We have the first version of our website. Expect updates soon.
+
+<!--Include social share buttons-->
+
+<!--{{< include /files/includes/_socialshare.qmd >}}-->

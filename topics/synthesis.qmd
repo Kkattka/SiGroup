@@ -4,9 +4,8 @@ title: "Topics"
 title-block-banner: false
 format: dashboard
 ---
-## Row
-
-::: {.card title="Synthesis of silicon quantum dots"}
+::: {.card .card-close-wrap title="Synthesis of silicon quantum dots"}
+[Close](/topics.qmd){.btn .btn-primary .btn-close-custom}
 
 In general, silicon needs to be heated to <em>high temperatures</em> to form crystalline structures. Our synthetic approach bypasses this requirement. For this, we apply a synthetic approach originally developed by Prof. Uwe Kortshagen at the University of Minnesota based on <em>non-thermal plasma</em>, which is a highly reactive environment consisting of charged particles (ions and electrons) and radical species. The energetic conditions in non-thermal plasma are governed by the <em>kinetic energy of positively charged </em>ions rather than by temperature and, with proper settings, they allow us to access reactions which would otherwise be difficult to carry out. Our approach also addresses the second issue with the synthesis of crystalline silicon structures. Finding an appropriate precursor, or <em>source of silicon</em>, can be generally problematic due to the strength of the covalent silicon-silicon bond. In non-thermal plasma, nanostructures are synthesized from gas phase, which means that a very simple molecule of a common industrial gas, <em>silane</em> or SiH<sub>4</sub>, can be the source of "pure" silicon, which then crystallizes into the tiny ordered structures directly from the gas phase. 
 
@@ -14,5 +13,4 @@ To synthesize silicon quantum dots, we built and operate <em>a low-pressure glas
 
 Tabulka s parametery, obrazek, odkaz na laborku, pripadne tabulka s parametry muze byt v laborce ????
 
-[Close](/topics.qmd){.btn .btn-primary}
 :::

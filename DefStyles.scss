@@ -3,6 +3,7 @@ $body-bg: #f1f1f1;
 $link-color:#4478A6;   /*#9b4e01;*/
 $hover-color: darken($link-color, 20%);   
 /*$visited-color: lighten($link-color, 20%);*/
+$primary: #c2c2c2;  /* primary button color*/
 
 a {
   color: $link-color;
@@ -26,4 +27,27 @@ a {
 .card img {
   max-width: 300px;
   height: auto;
+}
+
+.btn-close-custom {
+  background-color: #c2c2c2; 
+  border-color: #c2c2c2;
+  color: #ffffff;
+  font-size: 1rem;
+  padding: 0.2rem 1.5rem;
+
+  &:hover {
+    background-color: darken($primary, 20%);  
+    border-color: lighten($primary, 10%);  
+  }
+}
+
+.card-close-wrap {
+  position: relative;
+}
+
+.card-close-wrap .btn-close-custom {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
 }

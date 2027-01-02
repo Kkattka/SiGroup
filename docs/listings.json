@@ -2,9 +2,7 @@
   {
     "listing": "/posts.html",
     "items": [
-      "/posts/event-title/index.html",
-      "/posts/news-title/index.html",
-      "/posts/paper-title/index.html"
+      "/posts/news-title/WebSiteLive.html"
     ]
   },
   {
@@ -14,9 +12,7 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/event-title/index.html",
-      "/posts/news-title/index.html",
-      "/posts/paper-title/index.html"
+      "/posts/news-title/WebSiteLive.html"
     ]
   },
   {
@@ -33,7 +29,8 @@
       "/topics/synthesis.html",
       "/topics/chemistry.html",
       "/topics/optics.html",
-      "/topics/structure.html"
+      "/topics/structure.html",
+      "/topics/applications.html"
     ]
   }
 ]
